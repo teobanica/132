@@ -1,0 +1,27 @@
+{
+  "title": "On the condensation of calcium isotopes",
+  "description": "<p>Calcium has 6 natural isotopes, and only <sup>40</sup>Ca was condensed. We study the cooling of the others by evaporation, when atoms are lost by collisions with the background gas, at the rate &Gamma;, and by recombination, where 3 atoms become a molecule and an atom. The scattering length a and the constant C &le; 67.12 of the recombination enter in the losses only via the number &epsilon; = C<sup>2</sup>a<sup>2</sup>m&Gamma;/&#8463;. We prove a sharp inequality for the kinetic equation, with the statistics of Bose included. If the products of recombination leave the trap, then the number D of atoms in the lowest state cannot increase when &epsilon;D/(1+D)<sup>3</sup> &ge; 64&pi;<sup>5</sup>/3. So there is no such obstruction for &epsilon; &lt; 144&pi;<sup>5</sup>. If the energy of the molecules remains in the gas, then a and the density disappear, and only the product CD matters. The scattering lengths of the 6 isotopes come from one phase, to which 2 neutrons add almost exactly &pi;. For <sup>40</sup>Ca the finite range of the forces divides the largest C by 3, and then the theory agrees with the measured recombination. Finally, we follow the cooling in time with the kinetic equation. In this model the 4 bosonic isotopes with a &gt; 0 reach the condensation. For <sup>46</sup>Ca, where a = 1970 Bohr radii, one needs at most 5 times more atoms than for <sup>40</sup>Ca, and probably less, because a is close to a minimum of recombination predicted by the theory of Efimov. The main difficulties for this isotope are the very small density and temperature.</p><p>This record contains the paper and the programs, in Python and C.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Claude 5.6"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "calcium",
+    "isotopes",
+    "Bose-Einstein condensate",
+    "evaporative cooling",
+    "three-body recombination",
+    "Efimov effect",
+    "effective range",
+    "kinetic equation",
+    "scattering length"
+  ]
+}
