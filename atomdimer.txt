@@ -1,0 +1,15 @@
+unitarity below the threshold: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+independence of the path: [np.complex128(0.8447466+0.2749684j), np.complex128(0.8447466+0.2749684j), np.complex128(0.8447466+0.2749684j), np.complex128(0.9329957+0.3190786j), np.complex128(0.9329957+0.3190786j), np.complex128(0.9329957+0.3190786j)]
+K_max=402.7, C_max=67.12
+J=2: largest rate 0.2137 at E=2.3
+J=1,3,4 at E=1,10: [[np.float64(0.00117), np.float64(0.01191)], [np.float64(0.01545), np.float64(0.0293)], [np.float64(0.00211), np.float64(0.01123)]]
+threshold C over one period: min 0.053 max 67.230
+finite range: rho, kb^2, unitarity below the threshold, independence of the path
+  0.001 1.0010 7.7e-14 [np.complex128(0.89321-0.33409j), np.complex128(0.89321-0.33409j), np.complex128(-0.27276-0.61707j), np.complex128(-0.27276-0.61707j)]
+  0.1 1.1146 7.3e-15 [np.complex128(0.96068+0.01782j), np.complex128(0.96068+0.01782j), np.complex128(-0.05127-0.61202j), np.complex128(-0.05127-0.61202j)]
+  0.3 1.5010 3.0e-15 [np.complex128(-0.99367+0.08516j), np.complex128(-0.99367+0.08516j), np.complex128(0.67983+0.70225j), np.complex128(0.67983+0.70225j)]
+  0.36 1.7106 2.8e-15 [np.complex128(-0.5162+0.85646j), np.complex128(-0.5162+0.85646j), np.complex128(0.62185-0.55182j), np.complex128(0.62185-0.55182j)]
+largest C at the threshold for rho=.3607, and 3 places where the integrals are cut
+  3.6  19.90
+  4.2  19.94
+  4.6  19.96

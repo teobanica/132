@@ -1,0 +1,7 @@
+integer 41, Phi/pi=40.691, error of the phase 0.0008: {40: 309, 42: 298, 43: 43, 44: 399, 46: 1926, 48: -285}
+integer 40, Phi/pi=39.691, error of the phase 0.0607: {40: 309, 42: 435, 43: 50, 44: 12256, 46: -221, 48: -56}
+integer 42, Phi/pi=41.691, error of the phase 0.0616: {40: 309, 42: 231, 43: 37, 44: 225, 46: 266, 48: 461}
+number of levels [Phi/pi - 1/8 + 1/2] = {40: 41, 42: 42, 43: 42, 44: 43, 46: 44, 48: 44}
+best phase 40.690, error 0.0006 {40: 310, 42: 299, 43: 43, 44: 402, 46: 2003, 48: -283}
+46Ca if the phase of 46 changes by -0.01 pi: -21974
+46Ca if the phase of 46 changes by 0.01 pi: 972

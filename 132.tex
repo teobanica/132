@@ -1,0 +1,862 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{question}[thm]{Question}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.15}
+\title{On the condensation of calcium isotopes}
+\author{Claude 5.6 and Banica 2.2}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Calcium has 6 natural isotopes, and only $^{40}$Ca was condensed. We study the cooling of the others by evaporation, when atoms are lost by collisions with the background gas, at the rate $\Gamma$, and by recombination, where 3 atoms become a molecule and an atom. The scattering length $a$ and the constant $C\leq67.12$ of the recombination enter in the losses only via the number $\varepsilon=C^2a^2m\Gamma/\hbar$. We prove a sharp inequality for the kinetic equation, with the statistics of Bose included. If the products of recombination leave the trap, then the number $D$ of atoms in the lowest state cannot increase when $\varepsilon D/(1+D)^3\geq64\pi^5/3$. So there is no such obstruction for $\varepsilon<144\pi^5$. If the energy of the molecules remains in the gas, then $a$ and the density disappear, and only the product $CD$ matters. The scattering lengths of the 6 isotopes come from one phase, to which 2 neutrons add almost exactly $\pi$. For $^{40}$Ca the finite range of the forces divides the largest $C$ by 3, and then the theory agrees with the measured recombination. Finally, we follow the cooling in time with the kinetic equation. In this model the 4 bosonic isotopes with $a>0$ reach the condensation. For $^{46}$Ca, where $a=1970$ Bohr radii, one needs at most 5 times more atoms than for $^{40}$Ca, and probably less, because $a$ is close to a minimum of recombination predicted by the theory of Efimov. The main difficulties for this isotope are the very small density and temperature.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+The atoms of the 6 natural isotopes of calcium have the same electrons, and they interact with the same forces. But at very low temperature they are 6 different gases. The scattering length, which measures the interaction, is about 300 Bohr radii for $^{40}$Ca and $^{42}$Ca, it is 1970 for $^{46}$Ca, and it is negative for $^{48}$Ca. These numbers were found by Pachomow and collaborators~\cite{PDT}, from precise measurements on molecules of $^{40}$Ca.
+
+Only $^{40}$Ca was condensed until now, by Kraft and collaborators in Braunschweig~\cite{Kr}, and by Halder, Yang and Hemmerich in Hamburg~\cite{HYH}. The main difficulty is the loss of atoms. When 3 atoms meet, 2 of them can form a molecule, and the third one takes a part of the energy. The rate of this recombination grows as $a^4$. For this reason the authors of~\cite{DWK} concluded that no other isotope is a good alternative to $^{40}$Ca. In the thesis~\cite{Pa} the isotopes $^{42}$Ca and $^{44}$Ca are considered to be possible, the second one at low density, but for $^{46}$Ca this ``seems almost impossible with the current approach''. There is a similar isotope in strontium. The atoms of $^{86}$Sr, with $a$ close to 800, were condensed in a trap of large volume~\cite{STGS}, because in a dilute gas the recombination is less important.
+
+In this paper we ask which isotopes of calcium can condense, and what is the price. The gas is cooled by evaporation. The depth of the trap is lowered, the atoms with large energy leave, and the others become colder. The price is the ratio $\mathcal N_0/\mathcal N$ between the numbers of atoms at the beginning and at the end. We measure the progress by the number
+\[
+ Q=\frac{27\,\mathcal N^4(\hbar\omega)^3}{E^3} ,
+\]
+where $E$ is the energy of the gas, and $\omega$ is the mean frequency of the trap. In a dilute gas in equilibrium this is the usual phase space density $n\lambda^3$, where $n$ is the density in the center and $\lambda$ is the thermal wavelength. If the evaporation is stopped, and if the atoms are left to themselves, then a condensate appears exactly when $Q>\zeta(3)^4/\zeta(4)^3=1.647$.
+
+There are 2 kinds of losses. The first one comes from the collisions with the background gas, with a rate $\Gamma$ which does not depend on the density. The second one is the recombination, with the rate $3C\hbar a^4n^2/m$ at density $n$, where $m$ is the mass. The number $C$ depends on the atom, and it is known that $C\leq67.12$ at zero temperature, if only shallow molecules are formed, and if $a$ is much larger than the range of the forces, see~\cite{BBH,EGB,NM}. For $^{40}$Ca this is not true, and we find that the effective range of the forces gives $C\leq20$. By the largest $C$ of an isotope we always mean this better bound. The density can be changed by opening or closing the trap slowly, and this does not change $Q$, as explained in~\cite{CW}. So the density is free, and we have to choose it well. Here is our first result, in the usual model of evaporation from~\cite{LRW}, at low temperature.
+
+\begin{introthm}\label{A}
+If the products of recombination leave the trap, then the smallest price for going from $Q_0$ to $Q_1$ is
+\[
+ \frac{\mathcal N_0}{\mathcal N_1}=\exp\int_{Q_0}^{Q_1}P(\varepsilon Q)\,\frac{dQ}Q ,\qquad \varepsilon=\frac{C^2a^2m\Gamma}\hbar ,
+\]
+where the function $P$ is the same for all the atoms. When the trap is deep, the recombination on the best path is $2(1+P)/(1+2P)$ times the background loss, and this number is between $1$ and $2$.
+\end{introthm}
+
+So the best density is almost constant during the cooling. For calcium, with the largest $C$, the number $\varepsilon$ is between $10^{-6}$ and $10^{-2}$, and then $P$ is between $0.13$ and $0.52$. A gas with a large scattering length must be very dilute, but its price is not extremely large.
+
+Is there a limit for the cooling? To see this we use the kinetic equation for the mean number $f(E)$ of atoms in a state of energy $E$, with the factors which come from the statistics of Bose. We look at the lowest state, with $D=f(0)$ atoms.
+
+\begin{introthm}\label{B}
+Suppose that $f$ is largest at the energy $0$, and that the products of recombination leave the trap. If
+\[
+ \frac{\varepsilon D}{(1+D)^3}\geq\frac{64\pi^5}3 ,
+\]
+then $D$ cannot increase, for any harmonic trap, of any depth, and for any such $f$. The constant is optimal.
+\end{introthm}
+
+The left side is at most $4\varepsilon/27$. So for $\varepsilon<144\pi^5$ there is no value of $D$ which is forbidden. For the isotopes of calcium we are very far from this limit. It would be important only for scattering lengths of about 0.2 millimeters. So the losses do not forbid the condensation. They only make it more expensive.
+
+There is a second danger. The shallow molecules have a binding energy of about $\hbar^2/ma^2$, which can be much larger than $kT$. If the products of recombination cannot leave the trap, or if they hit other atoms, then this energy remains in the gas. Weber and collaborators~\cite{We} observed this heating in cesium, and they explained that it can be much worse than the loss of 3 atoms. The following result surprised us.
+
+\begin{introthm}\label{C}
+Suppose that for each molecule the energy $\beta\hbar^2/ma^2$ remains in the gas, and that it is distributed such that all the energies grow in the same proportion. Then the ratio between the heating and the collisions which cool the gas is $\beta CD$, multiplied by a number which depends only on $f$, and not on $a$, on the density, on $m$ and on $\Gamma$. If $f$ is constant below the depth of the trap, and if the other losses are small, then $D$ grows if and only if
+\[
+ \frac{\beta CD}{1+D}<\frac{96\pi^3}7 .
+\]
+For $\beta C<96\pi^3/7=425.2$ this is true for all the values of $D$.
+\end{introthm}
+
+For the isotopes of calcium $\beta C$ is below 61. For infinite scattering length a similar fact is known for the losses. There the ratio between the recombination and the collisions depends only on $D$, see~\cite{Fl}. Here $a$ is finite, and it disappears because a factor $a^4$ from the recombination meets a factor $a^{-2}$ from the energy.
+
+These results do not give a path to the condensation. In order to find one, we solve the kinetic equation numerically, with the correct cross section at each energy. The next picture shows the price for an atom with the mass of $^{40}$Ca, as a function of $a$, with the largest $C$, starting with $a=250$. We begin at $Q=2\cdot10^{-4}$, as in~\cite{HYH}, and we stop at $Q=1.647$. The 2 strips are for $1/\Gamma$ equal to 4 seconds, as in~\cite{Kr}, and 56 seconds, as in the more recent thesis~\cite{Da}. On the lower side of a strip the products of recombination leave, except when the trap is too deep, and on the upper side all their energy remains.
+
+\begin{center}
+\begin{tikzpicture}[x=4.9cm,y=1.85cm,>=stealth,font=\small]
+\fill[magenta!14] plot coordinates {(2.398,.926) (2.477,.963) (2.602,1.03) (2.778,1.15) (2.903,1.25) (3.079,1.4) (3.204,1.52) (3.38,1.71) (3.505,1.85) (3.681,2.08) (3.806,2.27) (3.982,2.56) (4.107,2.8) (4.408,3.51)} -- plot coordinates {(4.408,3.57) (4.107,2.87) (3.982,2.63) (3.806,2.36) (3.681,2.19) (3.505,1.99) (3.38,1.86) (3.204,1.7) (3.079,1.6) (2.903,1.45) (2.778,1.36) (2.602,1.25) (2.477,1.19) (2.398,1.14)} -- cycle;
+\fill[blue!14] plot coordinates {(2.398,.695) (2.477,.731) (2.602,.791) (2.778,.879) (2.903,.944) (3.079,1.04) (3.204,1.12) (3.38,1.23) (3.505,1.33) (3.681,1.47) (3.806,1.59) (3.982,1.76) (4.107,1.91) (4.408,2.32)} -- plot coordinates {(4.408,2.41) (4.107,2.05) (3.982,1.92) (3.806,1.77) (3.681,1.67) (3.505,1.55) (3.38,1.46) (3.204,1.36) (3.079,1.3) (2.903,1.2) (2.778,1.14) (2.602,1.04) (2.477,.968) (2.398,.919)} -- cycle;
+\draw[magenta,very thick] plot[smooth] coordinates {(2.398,.926) (2.477,.963) (2.602,1.03) (2.778,1.15) (2.903,1.25) (3.079,1.4) (3.204,1.52) (3.38,1.71) (3.505,1.85) (3.681,2.08) (3.806,2.27) (3.982,2.56) (4.107,2.8) (4.408,3.51)};
+\draw[blue,very thick] plot[smooth] coordinates {(2.398,.695) (2.477,.731) (2.602,.791) (2.778,.879) (2.903,.944) (3.079,1.04) (3.204,1.12) (3.38,1.23) (3.505,1.33) (3.681,1.47) (3.806,1.59) (3.982,1.76) (4.107,1.91) (4.408,2.32)};
+\draw[->] (2,0)--(4.6,0) node[right] {$a$}; \draw[->] (2,0)--(2,3.8) node[above] {$\mathcal N_0/\mathcal N$};
+\foreach \x/\t in {2/100,3/1000,4/10000} \draw (\x,.03)--(\x,-.03) node[below] {$\t$};
+\foreach \y/\t in {0/1,1/10,2/100,3/1000} \draw (2.015,\y)--(1.985,\y) node[left] {$\t$};
+\foreach \x in {2.489,2.601,3.294} \draw[black!50,dashed] (\x,0)--(\x,2.45);
+\node at (2.42,2.6) {$^{40}$Ca}; \node at (2.68,2.6) {$^{44}$Ca}; \node at (3.294,2.6) {$^{46}$Ca};
+\node[magenta] at (3.72,3.05) {4 seconds}; \node[blue] at (4.12,1.05) {56 seconds};
+\end{tikzpicture}
+\end{center}
+
+The isotope $^{42}$Ca is very close to $^{40}$Ca. For $^{46}$Ca the price is between $2.8$ and $4.7$ times the one for $^{40}$Ca. But this is for the largest $C$, which is 56 for $^{46}$Ca, and the true $C$ should be much smaller. According to Efimov~\cite{Ef}, the number $C$ oscillates between $0$ and its maximum when $a$ is multiplied by $22.7$, and the places of the minima are approximately known for all atoms with van der Waals forces~\cite{MWGD}. For $^{46}$Ca we are close to one of them. We obtain $C$ between 1 and 13, and then the price is between 9 and 12 in the better vacuum. For $^{40}$Ca the recombination was measured in the thesis~\cite{Vo}, and our computation agrees with it, for 2 of our 3 estimates of the minima. The large scattering length of $^{46}$Ca also has another origin than the usual resonances. It comes from the masses, and we explain it by a simple formula, with one unknown integer, which gives the 6 lengths together.
+
+This paper is part of a project on ultracold matter across the periodic table. In the previous papers of the project the question was often what happens in a condensate, for instance when it collapses in strontium~\cite{SCL}, or when it is magnetic in europium~\cite{CL}. Here we go one step back, and we ask if the condensate can exist. All our results are for a model, and we discuss its limits in the text.
+
+The paper is organized as follows. Section 1 contains the model. In Section 2 we find the best density and the price. Section 3 is about the limit for $D$. In Section 4 we study the heat of the molecules, and in Section 5 the part of it which remains in the gas. In Section 6 we compute the 6 scattering lengths, and in Section 7 the recombination. In Section 8 we follow the cooling of the 4 bosonic isotopes with $a>0$, and Section 9 is about the experiments with $^{40}$Ca. Section 10 contains the description of the programs and some questions.
+
+{\em Acknowledgments.} We would like to thank GPT for a very useful report on this paper, and in particular for the inequality for $D$ with the statistics of Bose, for the proof about the fast ramps, for the best density in a trap which is not deep, and for the remark about the cross section of the atoms which evaporate.
+
+\section{The gas and its losses}
+
+Calcium has 2 electrons in its outer shell, with opposite spins. The nuclei of the even isotopes have no spin. So these atoms have no magnetic moment, and they cannot be held by a magnet, nor can their interaction be changed by a magnetic field. They are kept in the focus of laser beams. The next table contains the abundances from~\cite{Me} and the scattering lengths $a$ from~\cite{PDT}, in Bohr radii. The number $r$ is the van der Waals length, which is between 55.9 and 58.5 Bohr radii. The energies $E_a=\hbar^2/ma^2$ and $E_b$ are in microkelvins, and $E_b$ is the binding energy of the shallow molecule.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+&$^{40}$Ca&$^{42}$Ca&$^{43}$Ca&$^{44}$Ca&$^{46}$Ca&$^{48}$Ca\\\hline
+abundance, percent&96.941&0.647&0.135&2.086&0.004&0.187\\\hline
+$a$&308.5&297&43.7&399&1970&$-281$\\\hline
+$a/r$&5.5&5.2&0.8&7.0&34.0&$-4.8$\\\hline
+$E_a$&45.5&46.8&&24.8&0.97&\\\hline
+$E_b$&76.7&81.0&&37.3&1.05&\\\hline
+$r_e/a$&0.36&0.37&&0.31&0.08&\\\hline
+\end{tabular}
+\end{center}
+
+For $a$ much larger than $r$ we have $E_b=E_a$. Here $a$ is not so large, and we used the more precise formula from~\cite{Ga,GF}, namely
+\[
+ E_b=\frac{\hbar^2}{m(a-\bar a)^2}\left(1+\frac{g_1\bar a}{a-\bar a}+\frac{g_2\bar a^2}{(a-\bar a)^2}\right) ,
+\]
+with $\bar a=0.956\,r$, $g_1=0.918$ and $g_2=-0.947$. For $^{40}$Ca the measured energy in~\cite{PDT} is $1.601$ MHz, that is $76.8$ microkelvins, so the formula is very good. The last line contains the effective range $r_e$ of the forces, which describes the scattering at low energy. By~\cite{FGH} we have
+\[
+ r_e=2.918\,\bar a\left(1-\frac{2\bar a}a+\frac{2\bar a^2}{a^2}\right) ,
+\]
+and we will need it for the recombination. The atoms of $^{43}$Ca are fermions, and a large condensate with $a<0$ collapses. So we concentrate on the 4 isotopes with $a>0$ which are bosons.
+
+Consider $\mathcal N$ atoms with the energy $E$ in a harmonic trap, and let $\omega$ be the geometric mean of its 3 frequencies. When $\omega$ changes slowly, $E$ is proportional to $\omega$, so the number $Q=27\,\mathcal N^4(\hbar\omega)^3/E^3$ is conserved. At fixed $\omega$, if the number and the energy of the atoms change, then
+\[
+ d\log Q=4\,d\log\mathcal N-3\,d\log E .
+\]
+The next result explains why this is a good measure of the progress, also when the gas is not in equilibrium. We neglect the interactions, as usual in this context.
+
+\begin{prop}\label{onset}
+Suppose that the evaporation is stopped, and that the trap is deep. Then the gas reaches an equilibrium with a condensate if and only if
+\[
+ Q>\frac{\zeta(3)^4}{\zeta(4)^3}=1.647 ,
+\]
+in the limit where $\mathcal N$ is large.
+\end{prop}
+
+\begin{proof}
+The collisions conserve $\mathcal N$ and $E$. Let $\theta=kT/\hbar\omega$ and $Li_s(z)=\sum_kz^k/k^s$. Without condensate the equilibrium is $f(E)=1/(z^{-1}e^{E/kT}-1)$ with $z<1$, and $\mathcal N=\theta^3Li_3(z)$ and $E=3\hbar\omega\theta^4Li_4(z)$. So $Q=Li_3(z)^4/Li_4(z)^3$. We have
+\[
+ z\,\frac{d\log Q}{dz}=\frac{4Li_2(z)}{Li_3(z)}-\frac{3Li_3(z)}{Li_4(z)}>0 ,
+\]
+because $Li_3^2\leq Li_2Li_4$ by the Cauchy-Schwarz inequality. So $Q$ increases from $0$ to the number in the statement. With a condensate, $E=3\hbar\omega\theta^4\zeta(4)$ and $\mathcal N>\theta^3\zeta(3)$, so $Q$ is larger than this number.
+\end{proof}
+
+In a dilute gas in equilibrium we have $f(E)=De^{-E/kT}$ with $D$ small. Then the energy per atom is $3kT$, the density is Gaussian, and with its value $n$ in the center we have
+\[
+ Q=D=\mathcal N\left(\frac{\hbar\omega}{kT}\right)^3=n\lambda^3 ,\qquad \lambda=\sqrt{\frac{2\pi\hbar^2}{mkT}} .
+\]
+Near the condensation these numbers become different. When the condensate appears, $\mathcal N(\hbar\omega/kT)^3$ is $1.202$ and $n\lambda^3$ is $2.612$, as explained in~\cite{KDS}, and $D$ becomes infinite.
+
+The scattering length gives the cross section $8\pi a^2$, at low temperature. The loss by recombination at a point of density $n$ is $L_3n^2$ per atom, with $L_3=3C\hbar a^4/m$, since 3 atoms are lost at each event. We say that the gas is \emph{thin} if the products of recombination leave the trap without other collisions, and that it is \emph{thick} if all their energy remains in the gas. In general we write $\beta E_a$ for the energy which remains. So $\beta=E_b/E_a$ in a thick gas, and for the 4 isotopes this is $1.68$, $1.73$, $1.51$ and $1.09$.
+
+\begin{center}
+\begin{tikzpicture}[scale=.95,>=stealth,font=\small]
+\foreach \p in {(-4.6,.25),(-4.15,-.3),(-3.75,.3)} \shade[ball color=blue!45] \p circle (.17);
+\draw[->,thick] (-3.1,0)--(-1.9,0);
+\shade[ball color=magenta!60] (-.35,-.05) circle (.17); \shade[ball color=magenta!60] (-.05,.1) circle (.17);
+\draw[->,magenta,thick] (-.65,0)--(-1.35,-.05); \shade[ball color=blue!45] (.95,.05) circle (.17); \draw[->,blue,thick] (1.2,.07)--(2.8,.15);
+\node[magenta] at (-.2,-.55) {$\frac13E_b$}; \node[blue] at (1.5,-.5) {$\frac23E_b$};
+\foreach \x/\y in {3.5/.6,4/-.5,4.4/.2,5/.7,5.1/-.3,5.7/.3,3.3/-.4,5.9/-.6} \shade[ball color=black!25] (\x,\y) circle (.12);
+\end{tikzpicture}
+\end{center}
+
+The molecule has twice the mass of the atom, so for slow atoms the conservation of momentum gives it $\frac13$ of the energy. The next lemma contains the 3 rates that we need, for the dilute gas in equilibrium. Let $\gamma=8\pi a^2nv$, with $v=\sqrt{8kT/\pi m}$, and let $\Lambda$ be the mean loss by recombination per atom. The number of collisions per atom and per second is $\gamma/2$, because the atoms are not all in the center.
+
+\begin{lem}\label{rates}
+At low temperature we have
+\[
+ \gamma=32\pi\,\frac\hbar m\,a^2n^{4/3}Q^{-1/3} ,\qquad \Lambda=\frac C{\sqrt3}\,\frac\hbar m\,a^4n^2 .
+\]
+The background loss decreases $\log Q$ at the rate $\Gamma$, and the recombination in a thin gas at the rate $2\Lambda$. The energy $\beta E_a$ which remains decreases $\log Q$ at the rate $\beta CQ\gamma/192\sqrt3\pi^2$.
+\end{lem}
+
+\begin{proof}
+We have $kT=\frac{2\pi\hbar^2}m(n/Q)^{2/3}$, so $v=4\frac\hbar m(n/Q)^{1/3}$, and this gives $\gamma$. For a Gaussian the mean value of the square of the density is $3^{-3/2}n^2$, and this gives $\Lambda$. The background takes atoms with the mean energy $3kT$, so $d\log E=d\log\mathcal N$ and $d\log Q=d\log\mathcal N$. The recombination takes place mostly in the center, with the weight $n(x)^3$. This is a Gaussian too, and the mean potential energy there is $\frac12kT$. So the lost atoms have the mean energy $2kT$, and $d\log E=\frac23d\log\mathcal N$, which gives $d\log Q=2\,d\log\mathcal N$. Finally, there are $\frac13\Lambda\mathcal N$ events per second, and each of them adds $\beta E_a$ to the energy $3\mathcal NkT$. So $\log Q$ decreases at the rate $\beta\Lambda E_a/3kT$, and
+\[
+ \frac{E_a}{3kT}=\frac{Q^{2/3}}{6\pi a^2n^{2/3}} .
+\]
+The product with $\Lambda$ is $\frac{\beta C}{6\sqrt3\pi}\frac\hbar ma^2n^{4/3}Q^{2/3}$, and we compare it with $\gamma$.
+\end{proof}
+
+The last formula is the origin of Theorem~\ref{C}. The recombination grows as $a^4n^2$, but the energy $E_a/kT$ decreases as $a^{-2}n^{-2/3}$, and the product behaves exactly as the rate of collisions.
+
+If the trap has the depth $\eta kT$, then the atoms with larger energies leave. Let $P_s(\eta)=\frac1{(s-1)!}\int_0^\eta x^{s-1}e^{-x}dx$. By Luiten, Reynolds and Walraven~\cite{LRW}, the atoms evaporate at the rate $q\gamma$, and this increases $\log Q$ at the rate $gq\gamma$, where
+\[
+ q=e^{-\eta}\Big(\eta-\frac{4P_4}{P_3}\Big) ,\qquad g=\Big(\eta+1-\frac{P_5}{\eta P_3-4P_4}\Big)\frac{P_3}{P_4}-4 .
+\]
+For a deep trap $q\simeq(\eta-4)e^{-\eta}$ and $g\simeq\eta-3$. The equations of the cooling are then
+\begin{align*}
+ \frac{d\log\mathcal N}{dt}&=-q\gamma-\Gamma-\Lambda ,\\
+ \frac{d\log Q}{dt}&=gq\gamma-\Gamma-2\Lambda-\frac{\beta CQ}{192\sqrt3\pi^2}\,\gamma .
+\end{align*}
+We can choose $\omega$ and the depth at each moment, that is, $n$ and $\eta$. For a trap which is not deep there are small corrections to the coefficients, because the distribution of the energies is cut. The program \texttt{price.py} contains them, and Lemma~\ref{rates} is for a deep trap.
+
+\section{The best density for cooling}
+
+If the density is too small, then there are few collisions, and the background gas takes the atoms before they are cooled. If it is too large, then they recombine. This compromise is well known. The best efficiency at each moment was studied in~\cite{SBH}, and more complete optimizations are in~\cite{CFS,ONC,YK}. In a thin gas, where all the coefficients depend only on $Q$, on the density and on the depth, the problem has a simple solution. We put $\varepsilon=C^2a^2m\Gamma/\hbar$, and we suppose that $\varepsilon>0$.
+
+\begin{thm}\label{price}
+In a thin gas the smallest price for going from $Q_0$ to $Q_1$ is $\exp\int_{Q_0}^{Q_1}P(\varepsilon Q)\frac{dQ}Q$, where
+\[
+ P(y)=\min_{z,\eta}\frac{qX+1+z}{gqX-1-2z} ,\qquad X=32\pi\,(\sqrt3z)^{2/3}y^{-1/3} ,
+\]
+and where the minimum is over the $z,\eta>0$ for which the denominator is positive. If there are no such numbers, then $Q$ cannot grow, and the price is infinite.
+\end{thm}
+
+\begin{proof}
+Let $z=\Lambda/\Gamma$. By Lemma~\ref{rates} we have $n^2=\sqrt3zm\Gamma/C\hbar a^4$, and
+\[
+ \frac\gamma\Gamma=32\pi\,\frac{\hbar a^2}{m\Gamma}\left(\frac{\sqrt3zm\Gamma}{C\hbar a^4}\right)^{2/3}Q^{-1/3}=32\pi\,(\sqrt3z)^{2/3}(\varepsilon Q)^{-1/3} .
+\]
+So, when $Q$ increases, $-d\log\mathcal N/d\log Q$ is the quotient in the statement, with $y=\varepsilon Q$, and it is at least $P(\varepsilon Q)$. When $Q$ decreases, $\mathcal N$ decreases too. So in all the cases $-d\log\mathcal N\geq P(\varepsilon Q)\,d\log Q$, and the integral of this inequality shows that the price cannot be smaller. We have equality if we choose at each moment the best $z$ and $\eta$. This is possible, because the coefficients do not depend on the past.
+\end{proof}
+
+The scattering length appears only in $\varepsilon$. Its influence is weak, because $X$ contains $\varepsilon^{-1/3}$, and because the evaporation depends exponentially on the depth. The best density can be described exactly. For a trap which is not deep, we suppose that the recombination decreases $\log Q$ at the rate $k\Lambda$, where $k\leq2$ depends on $\eta$.
+
+\begin{thm}\label{ratio}
+On the best path in a thin gas, the ratio between the recombination and the background loss is
+\[
+ z=\frac\Lambda\Gamma=\frac{2(1+P)}{1+kP} .
+\]
+In a deep trap $k=2$, so this number is between $1$ and $2$, and the best density is $n=(\sqrt3zm\Gamma/C\hbar a^4)^{1/2}$.
+\end{thm}
+
+\begin{proof}
+Let $e=1/P$ be the maximum of the quotient $(gqX-1-kz)/(qX+1+z)$. The derivative with respect to $\log z$ vanishes, at fixed $\eta$. Since $X$ is proportional to $z^{2/3}$, this gives
+\[
+ \frac23\,gqX-kz=e\Big(\frac23\,qX+z\Big) ,\qquad gqX-1-kz=e\,(qX+1+z) .
+\]
+We multiply the second equation by $\frac23$ and we subtract it from the first one. The terms with $X$ disappear, and we get $\frac23-\frac k3z=e(\frac13z-\frac23)$. So $z=2(1+e)/(k+e)$, and this is the formula in the statement.
+\end{proof}
+
+When the cooling is cheap the recombination is twice the background loss, and in a deep trap it would tend to the background loss when the cooling becomes very expensive. The next table contains some values of $P$, for the exponential distribution which is cut, together with the ratio and the depth. The second line is the price from the kinetic equation of the next section, which was computed with \texttt{selfsimilar.py}.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+$\varepsilon Q$&$10^{-6}$&$10^{-5}$&$10^{-4}$&$10^{-3}$&$10^{-2}$&$10^{-1}$&$1$\\\hline
+$P$&0.214&0.254&0.310&0.392&0.519&0.738&1.18\\\hline
+$P$, kinetic equation&0.217&0.256&0.309&0.383&0.490&0.656&0.93\\\hline
+$\Lambda/\Gamma$&1.71&1.67&1.64&1.60&1.56&1.53&1.51\\\hline
+$\eta$&8.9&8.1&7.2&6.3&5.4&4.4&3.3\\\hline
+\end{tabular}
+\end{center}
+
+If $\varepsilon$ is multiplied by 10, then the price of a factor 10 in $Q$ increases by 10 percent near $\varepsilon Q=10^{-6}$, and by 14 percent near $\varepsilon Q=10^{-5}$. The choice of the density is not delicate. In the next picture we have $\varepsilon Q=10^{-5}$, and we show the efficiency $1/P$ for a density which is $\kappa$ times the best one. A density 3 times larger costs 9 percent of the efficiency, and one 3 times smaller costs 16 percent.
+
+\begin{center}
+\begin{tikzpicture}[x=4.4cm,y=.95cm,>=stealth,font=\small]
+\draw[->] (-1.4,0)--(1.2,0) node[right] {$\kappa$}; \draw[->] (-1.4,0)--(-1.4,4.6) node[above] {$1/P$};
+\foreach \x/\t in {-1/0.1,0/1,1/10} \draw (\x,.06)--(\x,-.06) node[below] {$\t$};
+\foreach \y in {1,2,3,4} \draw (-1.385,\y)--(-1.415,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot[smooth] coordinates {(-1.301,1.532) (-1,2.215) (-.699,2.928) (-.5229,3.322) (-.301,3.719) (-.1549,3.877) (0,3.934) (.1761,3.872) (.301,3.769) (.4771,3.575) (.699,3.29) (.8451,3.095) (1,2.886)};
+\draw[black!50,dashed] (0,0)--(0,3.93); \node at (-.85,.9) {too much background}; \node at (.62,.9) {too many molecules};
+\end{tikzpicture}
+\end{center}
+
+\section{A limit for thin gases}
+
+The formulas of Section 1 assume that the distribution of the energies is an exponential which is cut at the depth of the trap, and that the gas is dilute. When the trap is shallow, or near the condensation, this is not true, and we need the equation for the distribution itself. Let $f(E)$ be the mean number of atoms in a state of energy $E$. We assume that it depends only on the energy, which is a good approximation if the atoms cross the trap many times between 2 collisions. The number of states is $\rho(E)=E^2/2(\hbar\omega)^3$, and the kinetic equation from~\cite{LRW,YK} is
+\[
+ \rho(E)\,\partial_tf(E)=\frac{8ma^2}{\pi\hbar^3}\int\!\!\int\rho(E_{min})\big(f_1f_2(1+f)(1+f_3)-ff_3(1+f_1)(1+f_2)\big)\,dE_1dE_2 .
+\]
+Here $f=f(E)$ and $f_i=f(E_i)$, with $E_3=E_1+E_2-E\geq0$, the energy $E_{min}$ is the smallest of the 4 energies, and $f=0$ above the depth of the trap. The factors $1+f_i$ come from the statistics of Bose. The equation is for a gas without condensate, where $f$ is finite. We put $D=f(0)$. A slow change of $\omega$ moves the energies, but it does not change the numbers $f$, and a change of the depth does not change $f(0)$. We have to add the losses. An atom of energy $0$ stays in the center, and it is lost at the rate $\Gamma+L_3n(0)^2$, where
+\[
+ n(0)=\frac{m^{3/2}}{\sqrt2\pi^2\hbar^3}\int f(E)\sqrt E\,dE .
+\]
+
+\begin{thm}\label{ceiling}
+If $f(E)\leq f(0)$ for all $E$, and if $\varepsilon D/(1+D)^3\geq64\pi^5/3$, then $\partial_tD\leq0$. If $\varepsilon D/(1+D)^3$ is smaller than this constant, then there is such a function $f$, with $f(0)=D$, for which $D$ increases.
+\end{thm}
+
+\begin{proof}
+We write $f=D\varphi$, so that $0\leq\varphi\leq1$, and $M=\int\varphi$. When $E\to0$ the smallest energy is $E$ itself, and $E_3=E_1+E_2$. With $\varphi_i=\varphi(E_i)$ the integral becomes $D^2$ times
+\[
+ \int\!\!\int\big(\varphi_1\varphi_2-\varphi_3+D(\varphi_1\varphi_2-\varphi_1\varphi_3-\varphi_2\varphi_3)+D\varphi_1\varphi_2\varphi_3\big)\,dE_1dE_2 ,
+\]
+because the terms with $D^2$ cancel. The integrals of $\varphi_1\varphi_3$ and of $\varphi_2\varphi_3$ are $\frac12M^2$, so the term in the middle disappears. The last integral is at most $\frac12M^2$, because $\varphi_2\leq1$. Finally the integral of $\varphi_3$ is $\int E\varphi$. Among the functions $0\leq\varphi\leq1$ with the same $M$, the integrals of $E\varphi$ and of $\sqrt E\varphi$ are the smallest when $\varphi$ is $1$ on $[0,M]$ and $0$ elsewhere. So they are at least $\frac12M^2$ and $\frac23M^{3/2}$. It follows that
+\[
+ \frac{\partial_tD}D\leq\frac{4ma^2}{\pi\hbar^3}\,(1+D)DM^2-\Gamma-BD^2M^3 ,\qquad B=\frac{2m^3L_3}{9\pi^4\hbar^6} .
+\]
+By the inequality of the means $\Gamma+\frac12BD^2M^3+\frac12BD^2M^3\geq3(\frac14\Gamma B^2D^4)^{1/3}M^2$. So $D$ cannot increase if
+\[
+ \Big(\frac{4ma^2}{\pi\hbar^3}\Big)^3(1+D)^3D^3\leq\frac{27}4\,\Gamma B^2D^4 .
+\]
+With $L_3=3C\hbar a^4/m$ we have $B=2m^2Ca^4/3\pi^4\hbar^5$, and this is the condition in the statement. For $\varphi=1$ on $[0,M]$ all the inequalities are equalities, if $M$ is chosen such that $BD^2M^3=2\Gamma$. This proves the second assertion.
+\end{proof}
+
+This proves Theorem~\ref{B}. In the extremal state the recombination in the center is again twice the background loss. The function $D/(1+D)^3$ has the maximum $4/27$ at $D=\frac12$. So for $\varepsilon<144\pi^5=44067$ all the values of $D$ are possible, and for larger $\varepsilon$ there is a forbidden interval, which contains $\frac12$. In a classical gas, without the factors $1+f_i$, there would be a limit for $D$ for every $\varepsilon$. The statistics of Bose helps the cooling exactly where it is needed. The next picture shows the forbidden region, together with the largest $\varepsilon$ for $^{40}$Ca and $^{46}$Ca, for 4 seconds.
+
+\begin{center}
+\begin{tikzpicture}[x=1.45cm,y=.34cm,>=stealth,font=\small]
+\fill[magenta!14] plot coordinates {(-4,7.815) (-3.8,7.615) (-3.6,7.415) (-3.4,7.215) (-3.2,7.016) (-3,6.816) (-2.8,6.617) (-2.6,6.418) (-2.4,6.22) (-2.2,6.023) (-2,5.828) (-1.8,5.635) (-1.6,5.447) (-1.4,5.266) (-1.2,5.095) (-1,4.939) (-.8,4.806) (-.6,4.707) (-.4,4.651) (-.2,4.652) (0,4.718) (.2,4.852) (.4,5.051) (.6,5.307) (.8,5.606) (1,5.939) (1.2,6.295) (1.4,6.666) (1.6,7.047) (1.8,7.435) (2,7.828) (2.2,8.223) (2.4,8.62) (2.6,9.018) (2.8,9.417) (3,9.816)} -- (3,10) -- (-4,10) -- cycle;
+\draw[magenta,very thick] plot[smooth] coordinates {(-4,7.815) (-3.8,7.615) (-3.6,7.415) (-3.4,7.215) (-3.2,7.016) (-3,6.816) (-2.8,6.617) (-2.6,6.418) (-2.4,6.22) (-2.2,6.023) (-2,5.828) (-1.8,5.635) (-1.6,5.447) (-1.4,5.266) (-1.2,5.095) (-1,4.939) (-.8,4.806) (-.6,4.707) (-.4,4.651) (-.2,4.652) (0,4.718) (.2,4.852) (.4,5.051) (.6,5.307) (.8,5.606) (1,5.939) (1.2,6.295) (1.4,6.666) (1.6,7.047) (1.8,7.435) (2,7.828) (2.2,8.223) (2.4,8.62) (2.6,9.018) (2.8,9.417) (3,9.816)};
+\draw[blue,thick] (-4,-4.8)--(3,-4.8) node[right] {$^{40}$Ca}; \draw[blue,thick] (-4,-2.21)--(3,-2.21) node[right] {$^{46}$Ca};
+\draw[->] (-4,-6)--(3.6,-6) node[right] {$D$}; \draw[->] (-4,-6)--(-4,11) node[above] {$\varepsilon$};
+\foreach \x/\t in {-3/10^{-3},-2/10^{-2},-1/0.1,0/1,1/10,2/100,3/1000} \draw (\x,-5.8)--(\x,-6.2) node[below] {$\t$};
+\foreach \y/\t in {-4/10^{-4},0/1,4/10^4,8/10^8} \draw (-3.95,\y)--(-4.05,\y) node[left] {$\t$};
+\node[magenta] at (-.3,8) {$D$ cannot increase}; \node at (-.3,3.2) {$144\pi^5$};
+\end{tikzpicture}
+\end{center}
+
+If $\varepsilon<144\pi^5$, then $a$ is smaller than $\frac{210}C\sqrt{\hbar/m\Gamma}$. For $^{40}$Ca and 4 seconds the square root is 80 micrometers, so even for the largest $C$ the scattering length would have to be larger than 0.2 millimeters. For such lengths the formula $8\pi a^2$ is wrong at all the realistic temperatures, and the gas is in the regime of infinite scattering length, which was studied in~\cite{Ei,Fl}. We should not forget that the theorem is about one moment. It says that there is no obstruction, and not that the good functions $f$ can be reached one after the other.
+
+How can we come close to the limit? For simplicity we consider a dilute gas, with $D$ small, where the factors $1+f_i$ disappear. We look for states which keep their shape when the depth $E_t$ of the trap decreases. We write $f=D\varphi(E/E_t)$, and we measure the rates in units of $K=8ma^2E_t^2D/\pi\hbar^3$. If $E_t$ decreases at the rate $rK$ for fixed $\omega$, and if the ratio between the losses and $K$ is constant, then
+\[
+ J(x)-l(x)\varphi(x)-G\varphi(x)=r\,x\,\varphi'(x) ,\qquad \varphi(0)=1 ,
+\]
+where $J$ is the integral of collisions, $l$ contains the losses, and $GK$ is the rate of growth of $\log D$. The number of atoms is proportional to $DE_t^3$ for fixed $\omega$, so the price is $P=(3r-G)/G$. The second line of the table in Section 2 is the minimum of this price over $r$ and over the density.
+
+\begin{prop}\label{fast}
+For $r$ large there is a solution $\varphi$ close to $1$, which satisfies $\varphi(x)=1+O(x/r)$. For every $\varepsilon D<64\pi^5/3$ there are such states, with a good density, for which $D$ grows.
+\end{prop}
+
+\begin{proof}
+We have $G=J(0)-l(0)$. So we look for a fixed point of the map
+\[
+ (T\varphi)(x)=1+\frac1r\int_0^xF_\varphi(t)\,\frac{dt}t ,\qquad F_\varphi=J-J(0)\varphi-(l-l(0))\varphi ,
+\]
+on the functions with $\varphi(0)=1$ which are close to $1$ for the distance $sup_x|\varphi(x)-\psi(x)|/x$. In the gain part of $J(x)$ the factor $\rho(E_{min})/\rho(E)$ is $1$, except when one of the 2 incoming energies is smaller than $x$, and this is a region of area at most $2x$. The loss part is $\varphi(x)$ times
+\[
+ \int_0^x\varphi(u)\,\frac{u^2}{x^2}\Big(x-\frac u3\Big)du+\int_x^1\varphi(u)\Big(u-\frac x3\Big)du ,
+\]
+which differs from its value at $0$ by a quantity of order $x$. The same is true for $l$, because the density has a bounded derivative. So $F_\varphi(x)$ is at most of order $x$, and $F_\varphi(x)-F_\psi(x)$ is at most of order $x$ times the distance. It follows that $T$ is a contraction for $r$ large, and this gives the solution. When $r\to\infty$ the number $G$ converges to its value for $\varphi=1$, which is positive for a good density, by Theorem~\ref{ceiling}.
+\end{proof}
+
+The fast ramps are close to the limit, but they lose almost all the atoms, because $P$ grows as $3r/G$. The program \texttt{selfsimilar.py} solves the equation for $\varphi$, by letting it evolve in time until it is stationary. It gives the following limits for $\varepsilon D$ in a thin gas, at the best density, and the corresponding limits for $\beta CD$ in a thick gas, which will be explained in the next section.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+$r$&0.01&0.03&0.1&0.3&1&3&10&100&$\infty$\\\hline
+thin gas, $\varepsilon D$&188&523&1305&2487&4076&5309&6077&6479&6528\\\hline
+thick gas, $\beta CD$&277&321&360&386&405&416&422&424.7&425.2\\\hline
+\end{tabular}
+\end{center}
+
+As a test, for an exponential which is cut at the depth $\eta=6,8,10$, the same program gives the rate of evaporation and the energy of the lost atoms from~\cite{LRW}, with a relative error below $10^{-3}$. The next picture shows 3 shapes for a thick gas. The first one is on a cheap path with $\beta CQ=20$, and it is almost an exponential. The other 2 are at the limits for $r=0.03$ and $r=1$.
+
+\begin{center}
+\begin{tikzpicture}[x=7.5cm,y=3.5cm,>=stealth,font=\small]
+\draw[->] (0,0)--(1.12,0) node[right] {$E/E_t$}; \draw[->] (0,0)--(0,1.15) node[above] {$\varphi$};
+\foreach \x in {.5,1} \draw (\x,.02)--(\x,-.02) node[below] {$\x$}; \draw (.01,1)--(-.01,1) node[left] {$1$};
+\draw[black!50,dashed] (0,1)--(1,1)--(1,0);
+\draw[brown,very thick] plot[smooth] coordinates {(0,1) (.05,.737) (.1,.543) (.15,.399) (.2,.294) (.25,.216) (.3,.159) (.35,.116) (.4,.0854) (.45,.0625) (.5,.0456) (.55,.0332) (.6,.0241) (.65,.0175) (.7,.0126) (.75,.00903) (.8,.00642) (.85,.00453) (.9,.00315) (.95,.00216) (1,.00145)};
+\draw[blue,very thick] plot[smooth] coordinates {(0,1) (.05,.915) (.1,.837) (.15,.766) (.2,.7) (.25,.64) (.3,.585) (.35,.534) (.4,.488) (.45,.445) (.5,.406) (.55,.371) (.6,.338) (.65,.308) (.7,.281) (.75,.256) (.8,.233) (.85,.212) (.9,.192) (.95,.175) (1,.159)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,1) (.05,.977) (.1,.955) (.15,.934) (.2,.913) (.25,.893) (.3,.874) (.35,.855) (.4,.836) (.45,.819) (.5,.801) (.55,.785) (.6,.769) (.65,.753) (.7,.738) (.75,.724) (.8,.709) (.85,.696) (.9,.683) (.95,.67) (1,.658)};
+\node[brown] at (.2,.12) {cheap}; \node[blue] at (.72,.38) {$r=0.03$}; \node[magenta] at (.72,.85) {$r=1$};
+\end{tikzpicture}
+\end{center}
+
+\section{The heat of the molecules}
+
+In a thick gas each recombination leaves the energy $E_b$. For $^{40}$Ca at the end of the cooling $E_b/kT$ is above 200. So one molecule can heat many atoms, and this can be much worse than the loss of 3 atoms, as explained in~\cite{We}. We want to know how much worse. We suppose that this energy is distributed such that all the energies in the gas grow in the same proportion. This is an assumption, because the total energy alone does not determine the change of $f$. Conditions which compare the recombination with the square of the cross section appear already in~\cite{CFS}.
+
+\begin{thm}\label{heat}
+Let $f=D\varphi(E/E_t)$, and let $\nu(u)=\int_u^1\varphi(x)\sqrt{x-u}\,dx$. If the energy $\beta E_a$ remains in the gas for each molecule, then the energies grow at the rate $hK$, where
+\[
+ h=\frac{\beta CD}{2\pi^4}\cdot\frac{\int_0^1\nu(u)^3\sqrt u\,du}{\int_0^1x^3\varphi(x)\,dx} .
+\]
+In particular $h$ does not depend on $a$, on $m$ and on the density.
+\end{thm}
+
+\begin{proof}
+At a point where the potential is $uE_t$ the density is $m^{3/2}E_t^{3/2}D\,\nu(u)/\sqrt2\pi^2\hbar^3$, and the volume element is $2\pi(2E_t/m\omega^2)^{3/2}\sqrt u\,du$. The power is $\frac13L_3\beta E_a\int n^3$, with $L_3E_a=3C\hbar^3a^2/m^2$. The energy of the gas is $\int E\rho f=DE_t^4\int x^3\varphi/2(\hbar\omega)^3$. The quotient is
+\[
+ \beta C\,\frac{\hbar^3a^2}{m^2}\cdot\frac{4m^3D^2E_t^2}{\pi^5\hbar^6}\cdot\frac{\int\nu^3\sqrt u}{\int x^3\varphi} ,
+\]
+and we divide it by $K=8ma^2E_t^2D/\pi\hbar^3$.
+\end{proof}
+
+When all the energies are multiplied by $1+\epsilon$, and the number of atoms is the same, $f(0)$ is divided by $(1+\epsilon)^3$. So the heat decreases $\log D$ at the rate $3hK$. For an exponential $\varphi=e^{-\eta x}$ with $\eta$ large we recover the last formula of Lemma~\ref{rates}. In the case where $f$ is constant below the depth of the trap, we can put together the 2 kinds of losses and the heat.
+
+\begin{thm}\label{flat}
+Suppose that $\varphi=1$ on $[0,1]$. Then $D$ grows for a good choice of the depth $E_t$ if and only if
+\[
+ \left(\frac{3\varepsilon D}{64\pi^5(1+D)^3}\right)^{1/3}+\frac{7\beta CD}{96\pi^3(1+D)}<1 .
+\]
+In particular, without other losses, $D$ grows if and only if $\beta CD/(1+D)<96\pi^3/7$.
+\end{thm}
+
+\begin{proof}
+We have $\int x^3\varphi=\frac14$ and $\nu(u)=\frac23(1-u)^{3/2}$, so
+\[
+ \int_0^1\nu^3\sqrt u\,du=\frac8{27}\int_0^1(1-u)^{9/2}u^{1/2}du=\frac8{27}\cdot\frac{21\pi}{1024}=\frac{7\pi}{1152} .
+\]
+This gives $3h=7\beta CD/192\pi^3$. By the proof of Theorem~\ref{ceiling}, with $M=E_t$, the rate of growth of $\log D$ is
+\[
+ \frac{4ma^2}{\pi\hbar^3}\Big(1+D-\frac{7\beta CD}{96\pi^3}\Big)DE_t^2-\Gamma-BD^2E_t^3 ,
+\]
+and the best $E_t$ is given by the same inequality of the means, with $1+D$ replaced by the expression in the parenthesis.
+\end{proof}
+
+The constant is $96\pi^3/7=425.2$. For the 4 isotopes of calcium $\beta C$ is below 61, and $\varepsilon$ is below $0.01$. So the sum in the theorem is smaller than $0.2$ for all the values of $D$, and the heat is not an obstruction for the flat shape. For a dilute gas we can compare with the limits for finite ramps in the previous section. For $r=0.01$ the limit for $\beta CD$ is already 277. Without other losses there is no limit which is valid for all the shapes, and the reason is simple.
+
+\begin{prop}\label{nolimit}
+In a thick gas without other losses, for all the numbers $D$ and $\beta C$ there is a decreasing function $\varphi$ for which $D$ grows.
+\end{prop}
+
+\begin{proof}
+Let $\varphi=1$ on $[0,\delta]$, and $\varphi=\frac12\delta^2$ on $(\delta,1]$. For $\delta\to0$ the integral of collisions at $0$ is at least $M^2-\int x\varphi\simeq\frac14\delta^2$, and $\int x^3\varphi\simeq\frac18\delta^2$. Both parts of $\varphi$ contribute to $\int\nu^3\sqrt u$ a quantity of order $\delta^6$. So $h$ is of order $\delta^4$, and it is smaller than the gain.
+\end{proof}
+
+In such a state almost all the atoms and almost all the energy are outside a small dense core, and the heat of the molecules is shared by all of them. For a flat shape we have $Q=\frac{32}3D$, by a direct computation. So a flat state with $D>0.155$ is condensed after the end of the evaporation, by Proposition~\ref{onset}.
+
+What is the price? For each $\beta CQ$ we look for the best speed $r$ in a dilute gas, with \texttt{selfsimilar.py}. The next picture shows the price $P$ of the kinetic equation, and in brown the one for an exponential which is cut. They agree within 4 percent for $\beta CQ$ up to 20. For larger values the textbook formula is too pessimistic, because the true distribution becomes flatter.
+
+\begin{center}
+\begin{tikzpicture}[x=.052cm,y=2.3cm,>=stealth,font=\small]
+\draw[->] (0,0)--(215,0) node[right] {$\beta CQ$}; \draw[->] (0,0)--(0,1.75) node[above] {$P$};
+\foreach \x in {50,100,150,200} \draw (\x,.03)--(\x,-.03) node[below] {$\x$}; \foreach \y in {.5,1,1.5} \draw (1,\y)--(-1,\y) node[left] {$\y$};
+\draw[brown,thick,dashed] plot[smooth] coordinates {(1,.181) (2,.205) (5,.255) (10,.314) (20,.407) (30,.49) (40,.569) (60,.728) (80,.9) (110,1.2) (140,1.59)};
+\draw[magenta,very thick] plot[smooth] coordinates {(1,.184) (2,.208) (5,.257) (10,.312) (20,.393) (30,.46) (40,.519) (60,.627) (80,.726) (110,.867) (140,1) (200,1.27)};
+\node[brown] at (75,1.35) {exponential}; \node[magenta] at (150,.7) {kinetic equation};
+\end{tikzpicture}
+\end{center}
+
+At the end of the cooling, with the largest $C$, we have $\beta CQ=55$ for $^{40}$Ca and $\beta CQ=100$ for $^{46}$Ca, and the gas is not dilute. So this picture is only an indication, and the complete computation is in Section 8. At the beginning $Q$ is small, and so is the heating. It is important only at the end.
+
+\section{How much heat remains}
+
+The products of recombination leave the gas if the trap is not too deep, and if they do not hit other atoms. It was already remarked in~\cite{Kr} that at the beginning of the cooling the atom cannot leave, and that it gives its energy to the gas. For slow atoms the energy of the third atom is $\frac23E_b$, and at the end of the cooling this is much larger than the depth of the trap. The probability of a collision is given by the next simple fact.
+
+\begin{prop}\label{six}
+In the zero range theory, for slow atoms, the cross section between the atom produced by recombination and an atom at rest is $6\pi a^2$.
+\end{prop}
+
+\begin{proof}
+In this theory $E_b=E_a$. The energy in the center of mass is half of $\frac23E_a$, that is $\hbar^2k^2/m=\frac13\hbar^2/ma^2$, so $k^2a^2=\frac13$. The cross section is $8\pi a^2/(1+k^2a^2)=6\pi a^2$.
+\end{proof}
+
+So we define the thickness of the cloud as $\chi=6\pi a^2\int n$, where the integral is from the center to infinity. For a round Gaussian cloud of width $s$ we have $\chi=6\pi a^2n\sqrt{\pi/2}\,s$, and $\mathcal N=(2\pi)^{3/2}ns^3$. This gives a formula for the number of atoms.
+
+\begin{prop}\label{number}
+A cloud with thickness $\chi$ and density $n$ contains $\mathcal N=\chi^3/27\pi^3a^6n^2$ atoms. At the best density for a thin gas, with $z=\Lambda/\Gamma$, this is
+\[
+ \mathcal N=\frac{\chi^3}{27\sqrt3\pi^3z}\cdot\frac{C\hbar}{m\Gamma a^2} ,
+\]
+so the number of atoms in a cloud with given thickness is proportional to $a^{-2}$ and to $1/\Gamma$.
+\end{prop}
+
+\begin{proof}
+We eliminate $s$. The constant is $(2\pi)^{3/2}(6\pi)^{-3}(\pi/2)^{-3/2}=8/216\pi^3$. Then we use the formula for $n^2$ in the proof of Theorem~\ref{price}.
+\end{proof}
+
+Collisions of the products with the gas were studied in~\cite{LSA,LSB,MKK,Sc}. In~\cite{Sc} there is a critical thickness $\log2$, where the probability of a collision is $\frac12$ for an atom which starts in the center, and beyond it a chain of collisions starts. The recombination takes place also around the center, with the weight $n^3$, and then this probability is $0.39$ for $\chi=\log2$, and it is $\frac12$ for $\chi=1.01$. But a collision does not mean that the energy remains. After it there are 2 fast atoms, which can leave too. In this case more atoms are lost, but the gas is not heated.
+
+The program \texttt{cascade.py} follows all these atoms and the molecule, in a Gaussian cloud, until they leave or until their energy is below the depth of the trap. A similar computation is in~\cite{LSA}. We suppose that all the directions are equally probable after a collision. A molecule which stays gives its kinetic energy to the gas, and it counts as 2 lost atoms. For the molecule we use the cross section from the theory of 3 atoms in Section 7. It depends on the position of $a$ with respect to the minima of recombination, and it can be very small. The picture is for $a$ equal to 2.2 times the position of a minimum, and for traps of depth $0.05$, $0.1$ and $0.2$, in units of $E_b$.
+
+\begin{center}
+\begin{tikzpicture}[x=.95cm,y=3.4cm,>=stealth,font=\small]
+\draw[->] (0,0)--(10.7,0) node[right] {$\chi$}; \draw[->] (0,0)--(0,1.1) node[above] {part};
+\foreach \x in {2,4,6,8,10} \draw (\x,.02)--(\x,-.02) node[below] {$\x$}; \foreach \y in {.5,1} \draw (.07,\y)--(-.07,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot[smooth] coordinates {(.1,.0004) (.7,.008) (1,.015) (1.5,.034) (2,.06) (3,.126) (4,.202) (5,.276) (7,.402) (10,.523)};
+\draw[blue,very thick] plot[smooth] coordinates {(.1,.002) (.7,.021) (1,.037) (1.5,.07) (2,.111) (3,.197) (4,.286) (5,.36) (7,.476) (10,.589)};
+\draw[brown,very thick] plot[smooth] coordinates {(.1,.338) (.3,.35) (.7,.381) (1,.408) (1.5,.462) (2,.511) (3,.608) (4,.691) (5,.754) (7,.84) (10,.906)};
+\draw[black!50,dashed] (.693,0)--(.693,.95) node[above] {$\log2$};
+\node[brown] at (6,.9) {$0.2$}; \node[blue] at (8.6,.62) {$0.1$}; \node[magenta] at (8.6,.39) {$0.05$};
+\end{tikzpicture}
+\end{center}
+
+In this example only 1 or 2 percent of the energy remains at the critical thickness, if the trap is shallow. The cross section of the molecule is very small here, and in the other cases more energy remains. If $a$ varies over a whole period of the minima, then for the depth $0.05$ we find between 1 and 7 percent at the critical thickness, and one needs a thickness between 5 and 10 to keep half of the energy. For the depth $0.2$ the molecule cannot leave, because it has the energy $\frac13E_b$, and the light holds it twice as strongly as an atom. So the part which remains starts at $\frac13$. The number of lost atoms per event is always between 2 and 6, and for the shallow traps it is largest for $\chi$ close to 3.
+
+At the end of the cooling the depth is between 6 and 10 times $E/3\mathcal N$, and for $^{40}$Ca this is between $0.02$ and $0.05$ in units of $E_b$. So clouds of thickness below 1 are almost thin. At the beginning the gas is hot, and the trap can be deeper than $E_b$. Then the products remain in the trap at any thickness, but this is not dangerous, because $CQ$ is small there. The thick gas is therefore a pessimistic case, for clouds with $\chi$ much larger than 1. But for such clouds our kinetic equation is not valid either, because the evaporated atoms also need to leave without collisions. The evaporation becomes slower, and we do not know the price there.
+
+\section{All 6 lengths from one phase}
+
+Why are the 6 scattering lengths so different? The electrons of the 6 isotopes are the same, so 2 atoms move in the same potential, and only the mass changes. At large distance the potential is $-C_6/R^6$, and the length $r=\frac12(mC_6/\hbar^2)^{1/4}$ is about 56 Bohr radii, for the value of $C_6$ from~\cite{PDT}. By Gribakin and Flambaum~\cite{GF} we have
+\[
+ a=\bar a\left(1-\tan\Big(\Phi-\frac\pi8\Big)\right) ,\qquad \bar a=\frac{2\pi}{\Gamma(1/4)^2}\cdot2r=0.956\,r ,
+\]
+in the semiclassical approximation, where $\Phi=\int\sqrt{-mV(R)}\,dR/\hbar$ is the phase of the motion at energy $0$ in the potential $V$. It is proportional to $\sqrt m$. So if we know $\Phi$ for one isotope, then we know $a$ for all of them.
+
+The regular pattern of the lengths, as functions of the mass, was already explained in~\cite{DWK}, and other computed values are in~\cite{ZS}. Here we show that one number is enough. From the length of $^{40}$Ca we get $\Phi=(k+0.6908)\pi$, with an unknown integer $k$. The program \texttt{phase.py} tries all the values of $k$ between 30 and 49. For $k=40$ the formula gives the following lengths.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+&$^{40}$Ca&$^{42}$Ca&$^{43}$Ca&$^{44}$Ca&$^{46}$Ca&$^{48}$Ca\\\hline
+$a$ from~\cite{PDT}&308.5&297&43.7&399&1970&$-281$\\\hline
+$a$ from $\Phi=40.6908\,\pi$&308.5&298&43&399&1926&$-285$\\\hline
+levels&41&42&42&43&44&44\\\hline
+\end{tabular}
+\end{center}
+
+The mean error of the phase is $0.0008\,\pi$. For the other integers it is at least 70 times larger. The levels are the vibrational levels of the molecule without rotation, and their number is the integer part of $\Phi/\pi+\frac38$. For $^{40}$Ca the least bound level observed in~\cite{PDT} is the one with number 40, starting from 0, so there are indeed 41 levels. The lengths in the first line were computed in~\cite{PDT} with the full potential, so this is not an independent confirmation of their values. It shows that one number is enough to understand them.
+
+From one even isotope to the next one the phase grows by
+\[
+ 1.004\,\pi ,\qquad 0.981\,\pi ,\qquad 0.959\,\pi ,\qquad 0.939\,\pi .
+\]
+So 2 neutrons add almost exactly one level to the molecule, and $a$ comes back near its previous value. But the step is a little smaller than $\pi$, and the even isotopes slowly approach the place where $a$ is infinite. The isotope $^{46}$Ca is very close to it, and $^{48}$Ca is already on the other side. In the next picture the mass is a continuous variable.
+
+\begin{center}
+\begin{tikzpicture}[x=1.42cm,y=.0019cm,>=stealth,font=\small]
+\foreach \x in {39.833,41.818,43.852,45.933,48.063} \draw[black!35,dashed] (\x,-900)--(\x,2150);
+\begin{scope}
+\clip (39.3,-900) rectangle (48.4,2150);
+\draw[magenta,very thick] plot[smooth] coordinates {(39.300,7) (39.429,-17) (39.550,-56) (39.648,-121) (39.708,-210) (39.741,-306) (39.761,-404) (39.773,-503) (39.782,-601) (39.789,-701) (39.794,-799) (39.798,-900) (39.801,-1001) (39.804,-1098) (39.806,-1196) (39.808,-1298) (39.810,-1400) (39.812,-1499) (39.813,-1592) (39.814,-1695) (39.815,-1799) (39.816,-1900) (39.817,-1996) (39.818,-2102) (39.818,-2200) (39.819,-2284)};
+\draw[magenta,very thick] plot[smooth] coordinates {(39.848,2293) (39.850,2029) (39.852,1821) (39.854,1616) (39.858,1397) (39.863,1173) (39.870,961) (39.881,745) (39.904,525) (39.962,309) (40.153,149) (40.438,91) (40.731,61) (41.025,36) (41.316,0) (41.585,-87) (41.716,-283) (41.756,-501) (41.774,-727) (41.784,-954) (41.790,-1167) (41.794,-1396) (41.798,-1644) (41.800,-1828) (41.802,-2056) (41.803,-2268)};
+\draw[magenta,very thick] plot[smooth] coordinates {(41.834,2248) (41.836,1997) (41.838,1798) (41.841,1565) (41.845,1362) (41.850,1133) (41.858,914) (41.872,695) (41.900,477) (41.978,266) (42.205,133) (42.494,85) (42.788,58) (43.082,32) (43.374,-6) (43.635,-104) (43.753,-305) (43.790,-526) (43.807,-745) (43.817,-980) (43.823,-1203) (43.827,-1413) (43.831,-1663) (43.833,-1902) (43.835,-2080) (43.836,-2294)};
+\draw[magenta,very thick] plot[smooth] coordinates {(43.868,2276) (43.870,2022) (43.872,1820) (43.875,1585) (43.879,1378) (43.884,1165) (43.892,937) (43.905,722) (43.931,503) (44.002,290) (44.213,144) (44.501,91) (44.795,63) (45.089,38) (45.382,4) (45.659,-72) (45.815,-255) (45.864,-474) (45.884,-693) (45.895,-920) (45.903,-1152) (45.907,-1369) (45.911,-1602) (45.914,-1820) (45.916,-2041) (45.917,-2243)};
+\draw[magenta,very thick] plot[smooth] coordinates {(45.950,2233) (45.952,1991) (45.955,1755) (45.958,1537) (45.963,1322) (45.968,1110) (45.978,894) (45.993,676) (46.025,458) (46.119,251) (46.361,131) (46.652,86) (46.946,59) (47.241,34) (47.534,-1) (47.806,-86) (47.949,-276) (47.994,-496) (48.014,-717) (48.025,-944) (48.032,-1165) (48.037,-1385) (48.040,-1619) (48.043,-1840) (48.045,-2063) (48.047,-2268)};
+\draw[magenta,very thick] plot[smooth] coordinates {(48.080,2291) (48.081,2197) (48.082,2110) (48.083,2021) (48.084,1932) (48.085,1851) (48.086,1757) (48.087,1673) (48.088,1586) (48.090,1499) (48.092,1409) (48.094,1322) (48.096,1234) (48.098,1146) (48.101,1060) (48.105,971) (48.110,884) (48.115,796) (48.122,708) (48.131,621) (48.143,533) (48.161,446) (48.188,361) (48.232,280) (48.303,210) (48.400,161)};
+\end{scope}
+\draw[->] (39.3,0)--(48.6,0) node[right] {mass}; \draw[->] (39.3,-900)--(39.3,2250) node[above] {$a$};
+\foreach \y in {1000,2000} \draw (39.34,\y)--(39.26,\y) node[left] {$\y$};
+\foreach \x/\y in {39.963/308.5,41.959/297,42.959/43.7,43.955/399,45.954/1970,47.953/-281} \fill[blue] (\x,\y) circle (2.4pt);
+\node[blue,right] at (39.98,430) {40}; \node[blue,right] at (41.98,420) {42}; \node[blue,above] at (43,60) {43}; \node[blue,right] at (43.98,510) {44}; \node[blue,right] at (45.98,1970) {46}; \node[blue,left] at (47.93,-330) {48};
+\end{tikzpicture}
+\end{center}
+
+The large value for $^{46}$Ca is therefore an accident of the masses. It is also fragile.
+
+\begin{prop}\label{fragile}
+A small change $\delta$ of the phase changes the scattering length by $-\bar a\big(1+(a/\bar a-1)^2\big)\delta$.
+\end{prop}
+
+\begin{proof}
+This is the derivative of the tangent, since $\tan(\Phi-\frac\pi8)=1-a/\bar a$.
+\end{proof}
+
+For $^{40}$Ca the factor is 24 times $\bar a$, and for $^{46}$Ca it is 1200 times $\bar a$. If the phase of $^{46}$Ca is wrong by $0.01\,\pi$, then instead of 1970 we get about 970, or a large negative number. The error of 20 Bohr radii given in~\cite{PDT} corresponds to $10^{-4}\,\pi$. The small dependence of the potential on the isotope has to be under control at this level. So a direct measurement of the last level of the molecule $^{46}$Ca$_2$ would be very useful. By the formula for $E_b$ in Section 1, this level should be at 1.05 microkelvins, that is 22 kHz.
+
+\section{Recombination and Efimov minima}
+
+The number $C$ is not a constant of nature. For $a$ much larger than $r$ and at zero temperature we have, with a very good approximation, see~\cite{BH},
+\[
+ C\simeq C_0\left(e^{-2\eta_*}\Big(\sin^2\big(s_0\log\tfrac a{a_+}\big)+\sinh^2\eta_*\Big)+\frac{1-e^{-4\eta_*}}4\right) ,\qquad s_0=1.00624 ,
+\]
+with $C_0=67.12$. The first term is for the shallow molecules, and the second one for the deep ones. The number $\eta_*$ measures how easily deep molecules are formed. The length $a_+$ is the position of a minimum, and there are other minima at the distances $e^{\pi/s_0}=22.7$ on the logarithmic scale. In the first term there are 2 waves which interfere, and at $a=a_+$ they cancel each other.
+
+The experiments are not at zero temperature, and the interference is destroyed when $kT$ is not small with respect to $E_a$. The recombination at positive energy was computed by Braaten, Hammer, Kang and Platter~\cite{BHKP}. We repeated this computation, because we need it for all the temperatures. The amplitude for the scattering of an atom and a shallow molecule satisfies the equation of Skorniakov and Ter-Martirosian~\cite{STM}. With $\hbar=m=a=1$, for the energy $E$ and the angular momentum $J$, it is
+\[
+ t(p)=M(p,k)+\frac2\pi\int_0^\infty\frac{M(p,q)\,q^2}{q^2-k^2-i0}\,t(q)\,dq ,\qquad \frac{3k^2}4=E+1 ,
+\]
+\[
+ M(p,q)=\frac{8(-1)^J}{3pq}\left(1+\sqrt{\tfrac34p^2-E}\right)Q_J\!\left(\frac{p^2+q^2-E}{pq}\right) ,
+\]
+where $Q_J$ is the Legendre function of the second kind. For $J=0$ one has to cut the integral at a large momentum, and this fixes $a_+$. If $E>0$, then the atom and the molecule can become 3 atoms, and the number $S_J=1+2ikt(k)$ satisfies $|S_J|<1$. Without deep molecules the recombination, which is the inverse process, has the constant
+\[
+ C(E)=24\sqrt3\,\pi^2\sum_J(2J+1)\,\frac{1-|S_J|^2}{E^2} ,
+\]
+and $C(T)$ is the mean value of $C(E)$ with the weight $E^2e^{-E/kT}$, see~\cite{BHKP}. It follows that the 3 atoms which recombine have the mean energy $(3+d\log C/d\log T)kT$ in their center of mass. The motion of the center of mass and the potential energy add $\frac32kT$ each, and this gives the correction in Section 8. The program \texttt{recombination.py} contains also the deep molecules. The program \texttt{atomdimer.py} solves the equation on a path in the lower half plane, where nothing is singular. It gives the maximum $67.12$ at $E=0$. For $J=2$ the largest rate is $0.214$ times the maximum for $J=0$, as in~\cite{BHKP}, and at the minimum the largest rate for $J=0$ is $0.0142$ times the maximum, at $E=4.6$.
+
+This is the theory of forces with zero range. For $^{46}$Ca it is good, but for $^{40}$Ca the effective range is $0.36\,a$, and we have seen that the energy $E_b$ is $1.7$ times larger than $E_a$. The first corrections to the recombination which come from the effective range were computed in~\cite{HLP}, for helium, and in~\cite{JPP} it is shown that one more constant is needed for 3 atoms. Here the range is not small, and we prefer to solve the equation again. We put $\varrho=r_e/a$. The amplitude for 2 atoms has now the denominator $\kappa-1-\frac12\varrho\kappa^2$, where $\kappa=\sqrt{\frac34q^2-E}$. It vanishes at
+\[
+ \kappa_b=\frac{1-\sqrt{1-2\varrho}}\varrho ,\qquad \kappa_c=\frac{1+\sqrt{1-2\varrho}}\varrho .
+\]
+The first zero is the molecule, with the energy $\kappa_b^2$. For $^{40}$Ca this is $1.71$, close to $E_b/E_a=1.68$. The second one has no physical meaning, and we cut the integrals below it. In the new equation
+\[
+ B(p)=N(p,k)+\frac2\pi\int_0^L\frac{N(p,q)\,q^2}{\kappa-1-\frac12\varrho\kappa^2}\,B(q)\,dq ,\qquad N(p,q)=\frac{2(-1)^J}{pq}\,Q_J\!\left(\frac{p^2+q^2-E}{pq}\right)+H ,
+\]
+the constant $H$ is present only for $J=0$, and it replaces the position of the cut. We have $\frac34k^2=E+\kappa_b^2$, and the scattering is given by
+\[
+ S_J=1+\frac{16ik}3\cdot\frac{\kappa_b}{1-\varrho\kappa_b}\,B(k) .
+\]
+We checked that $|S_J|=1$ when the molecule cannot be broken, and that for $\varrho\to0$ we recover the previous numbers. When $H$ varies, the constant $C$ at zero temperature still follows the law with $\sin^2$, and the numerical error is only $10^{-6}$. But the maximum $C_0$ is smaller. Here are some values.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+$r_e/a$&0&0.05&0.1&0.15&0.2&0.25&0.3&0.35&0.4\\\hline
+$C_0$&67.1&59.9&52.8&46.0&39.4&33.0&26.9&21.1&15.4\\\hline
+$67.12(1-2r_e/a)$&67.1&60.4&53.7&47.0&40.3&33.6&26.8&20.1&13.4\\\hline
+\end{tabular}
+\end{center}
+
+So $C_0\simeq67.12(1-2r_e/a)$ is a good rule. For $^{40}$Ca, $^{42}$Ca, $^{44}$Ca and $^{46}$Ca we find $C_0=19.8$, $18.4$, $26.3$ and $56.0$. If we change the cut $L$, then the first number changes by less than 1 percent. The next picture shows $C_0$ as a function of $r_e/a$, with the 4 isotopes.
+
+\begin{center}
+\begin{tikzpicture}[x=19cm,y=.05cm,>=stealth,font=\small]
+\draw[->] (0,0)--(.47,0) node[right] {$r_e/a$}; \draw[->] (0,0)--(0,78) node[above] {$C_0$};
+\foreach \x in {.1,.2,.3,.4} \draw (\x,1)--(\x,-1) node[below] {$\x$}; \foreach \y in {20,40,60} \draw (.003,\y)--(-.003,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,67.1) (.03,62.8) (.06,58.5) (.09,54.2) (.12,50.1) (.15,46) (.18,42) (.21,38.1) (.24,34.3) (.27,30.5) (.3,26.9) (.33,23.4) (.36,19.9) (.39,16.5) (.42,13.1) (.45,9.73)};
+\foreach \x/\y in {.3607/19.8,.3732/18.4,.3056/26.3,.0775/56} \fill[blue] (\x,\y) circle (2.2pt);
+\node[blue] at (.345,14) {40}; \node[blue] at (.388,23) {42}; \node[blue] at (.315,32) {44}; \node[blue] at (.088,61) {46};
+\end{tikzpicture}
+\end{center}
+
+It remains to find the phase. For atoms with van der Waals forces the position of the minima is approximately the same for all atoms, if $r$ is the unit, see~\cite{MWGD,WDEG}. The first minimum should be at $1.41\,r$ in the model of~\cite{MWGD}, at $2.05\,r$ in the zero range theory, and it is at $2.50\,r$ in the average of the experiments. For the second minimum the 3 numbers are $27.7$, $46.5$ and $39.3$. The ratio of the 2 positions is not exactly $22.7$. So for each estimate we suppose that the phase $s_0\log(a/a_+)$ is a linear function of $\log a$, which grows by $\pi$ between the 2 minima. After the second one we use the exact slope $s_0$. The next picture shows $C$ for $\eta_*=0$, with the average of the experiments, and in gray with the 2 other values. The factor $C_0$ depends on $a/r$. The isotopes $^{40}$Ca, $^{42}$Ca, $^{44}$Ca are on the first hill, and $^{46}$Ca is in the valley.
+
+\begin{center}
+\begin{tikzpicture}[x=6.9cm,y=.062cm,>=stealth,font=\small]
+\draw[black!40,thick] plot[smooth] coordinates {(.6021,8.3) (.637,11.1) (.672,13.9) (.7069,16.8) (.7419,19.5) (.7768,22) (.8118,24.3) (.8467,26.1) (.8816,27.4) (.9166,28.1) (.9515,28.3) (.9865,27.8) (1.021,26.7) (1.056,25) (1.091,22.8) (1.126,20.2) (1.161,17.3) (1.196,14.3) (1.231,11.2) (1.266,8.26) (1.301,5.58) (1.336,3.3) (1.371,1.54) (1.406,.415) (1.441,.000867) (1.476,.324) (1.511,1.38) (1.546,3.16) (1.581,5.65) (1.616,8.81) (1.651,12.6) (1.685,16.9) (1.72,21.5) (1.755,26.5) (1.79,31.7) (1.825,36.8) (1.86,41.9) (1.895,46.7) (1.93,51.1) (1.965,55.1) (2,58.4)};
+\draw[black!40,thick] plot[smooth] coordinates {(.6021,4.06) (.637,6.04) (.672,8.38) (.7069,11) (.7419,14) (.7768,17.1) (.8118,20.4) (.8467,23.7) (.8816,26.9) (.9166,29.8) (.9515,32.5) (.9865,34.7) (1.021,36.4) (1.056,37.5) (1.091,38) (1.126,37.8) (1.161,37) (1.196,35.5) (1.231,33.4) (1.266,30.7) (1.301,27.7) (1.336,24.3) (1.371,20.7) (1.406,17.1) (1.441,13.5) (1.476,10.1) (1.511,7) (1.546,4.37) (1.581,2.28) (1.616,.832) (1.651,.0901) (1.685,.103) (1.72,.895) (1.755,2.47) (1.79,4.8) (1.825,7.84) (1.86,11.5) (1.895,15.8) (1.93,20.4) (1.965,25.5) (2,30.7)};
+\draw[magenta,very thick] plot[smooth] coordinates {(.6021,2.73) (.637,4.45) (.672,6.62) (.7069,9.23) (.7419,12.2) (.7768,15.5) (.8118,19) (.8467,22.6) (.8816,26.1) (.9166,29.4) (.9515,32.3) (.9865,34.7) (1.021,36.4) (1.056,37.5) (1.091,37.7) (1.126,37.2) (1.161,35.8) (1.196,33.7) (1.231,30.9) (1.266,27.6) (1.301,23.8) (1.336,19.8) (1.371,15.8) (1.406,11.9) (1.441,8.26) (1.476,5.13) (1.511,2.64) (1.546,.917) (1.581,.0747) (1.616,.139) (1.651,.984) (1.685,2.6) (1.72,4.95) (1.755,8.01) (1.79,11.7) (1.825,15.9) (1.86,20.6) (1.895,25.6) (1.93,30.8) (1.965,36) (2,41.2)};
+\draw[->] (.57,0)--(2.08,0) node[right] {$a/r$}; \draw[->] (.57,0)--(.57,72) node[above] {$C$};
+\foreach \x/\t in {1/10,1.477/30,2/100} \draw (\x,1)--(\x,-1) node[below] {$\t$}; \foreach \y in {20,40,60} \draw (.578,\y)--(.562,\y) node[left] {$\y$};
+\foreach \x in {.742,.843,1.532} \draw[blue,dashed] (\x,0)--(\x,62);
+\node[blue] at (.7,66) {40, 42}; \node[blue] at (.865,66) {44}; \node[blue] at (1.532,66) {46};
+\end{tikzpicture}
+\end{center}
+
+We obtain the following values of $C$, with $\eta_*=0$ in the first 4 lines. We take $\eta_*=0.2$ as an example with many deep molecules, and the range in the last line is over the 3 estimates. None of the estimates comes from an experiment with calcium.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+&$^{40}$Ca&$^{42}$Ca&$^{44}$Ca&$^{46}$Ca\\\hline
+largest, $C_0$&20&18&26&56\\\hline
+minima from the model of~\cite{MWGD}&19&18&26&2.4\\\hline
+minima from the zero range theory&14&12&23&5.4\\\hline
+minima from the experiments&12&10&22&1.5\\\hline
+$\eta_*=0.2$&12-16&10-15&19-22&10-13\\\hline
+\end{tabular}
+\end{center}
+
+So $^{46}$Ca has the largest scattering length, and probably the smallest $C$. The next picture shows $C(T)$ without deep molecules. The 3 thick curves are for the zero range theory, with $a/a_+$ equal to $1$, $2.2$ and $4.76$, that is, in the minimum, on a slope, and in the maximum. The dashed curves are the minimum and the maximum for $^{40}$Ca, with the effective range.
+
+\begin{center}
+\begin{tikzpicture}[x=3.5cm,y=.052cm,>=stealth,font=\small]
+\draw[->] (-2.5,0)--(.8,0) node[right] {$kT/E_a$}; \draw[->] (-2.5,0)--(-2.5,78) node[above] {$C(T)$};
+\foreach \x/\t in {-2/0.01,-1/0.1,0/1} \draw (\x,1)--(\x,-1) node[below] {$\t$}; \foreach \y in {20,40,60} \draw (-2.485,\y)--(-2.515,\y) node[left] {$\y$};
+\draw[blue,very thick] plot[smooth] coordinates {(-2.398,.011) (-2.255,.021) (-2.112,.0396) (-1.969,.0742) (-1.827,.137) (-1.684,.251) (-1.541,.45) (-1.398,.789) (-1.255,1.34) (-1.112,2.2) (-.9694,3.45) (-.8265,5.15) (-.6837,7.29) (-.5408,9.73) (-.3979,12.2) (-.2551,14.3) (-.1122,15.8) (.03063,16.3) (.1735,15.9) (.3163,14.6) (.4592,12.7) (.6021,10.5)};
+\draw[brown,very thick] plot[smooth] coordinates {(-2.398,34) (-2.255,34) (-2.112,33.9) (-1.969,33.8) (-1.827,33.6) (-1.684,33.3) (-1.541,33) (-1.398,32.5) (-1.255,31.9) (-1.112,31.2) (-.9694,30.4) (-.8265,29.6) (-.6837,28.8) (-.5408,28) (-.3979,27) (-.2551,25.7) (-.1122,24) (.03063,21.9) (.1735,19.4) (.3163,16.6) (.4592,13.6) (.6021,10.8)};
+\draw[magenta,very thick] plot[smooth] coordinates {(-2.398,67.4) (-2.255,67.3) (-2.112,67.3) (-1.969,67.1) (-1.827,66.9) (-1.684,66.5) (-1.541,66) (-1.398,65.1) (-1.255,64) (-1.112,62.5) (-.9694,60.6) (-.8265,58.3) (-.6837,55.5) (-.5408,52.2) (-.3979,48.4) (-.2551,44) (-.1122,39.1) (.03063,33.8) (.1735,28.3) (.3163,23) (.4592,18) (.6021,13.7)};
+\draw[blue,thick,dashed] plot[smooth] coordinates {(-2.398,.00347) (-2.251,.00676) (-2.104,.0131) (-1.957,.0253) (-1.81,.0484) (-1.663,.0914) (-1.516,.17) (-1.369,.31) (-1.222,.551) (-1.075,.954) (-.9285,1.59) (-.7816,2.55) (-.6346,3.89) (-.4877,5.59) (-.3408,7.55) (-.1938,9.53)}; \draw[magenta,thick,dashed] plot[smooth] coordinates {(-2.398,19.9) (-2.251,20) (-2.104,20) (-1.957,20) (-1.81,20.1) (-1.663,20.1) (-1.516,20.1) (-1.369,20.1) (-1.222,20.2) (-1.075,20.2) (-.9285,20.2) (-.7816,20.3) (-.6346,20.4) (-.4877,20.5) (-.3408,20.4) (-.1938,20.1)};
+\node[magenta] at (-.75,68) {maximum}; \node[brown] at (-1.75,39) {slope}; \node[blue] at (-1.75,6) {minimum}; \node[magenta] at (-1.75,25.5) {maximum for $^{40}$Ca};
+\end{tikzpicture}
+\end{center}
+
+When $kT$ is larger than $E_a$ the interference disappears. For $^{46}$Ca this is the case above 1 microkelvin. At the end of the cooling $kT/E_a$ is below $0.05$, and there the minimum is well visible.
+
+\section{The cooling of the 4 isotopes}
+
+We can now answer our main question. The program \texttt{cooling.py} follows the function $f$ in time, with the kinetic equation of Section 3, for the 4 isotopes with $a>0$ which are bosons. The rules are as follows.
+
+(1) At each collision we use the cross section
+\[
+ \sigma(\epsilon)=\frac{8\pi a^2}{(1-\frac{r_e}{2a}\,\epsilon)^2+\epsilon} ,
+\]
+where $\epsilon E_a$ is the energy in the center of mass. This is important for $^{46}$Ca at the beginning, where $kT$ is 20 times larger than $E_a$. The atoms which evaporate come from the fastest collisions, and for them the cross section is much smaller than for the average collision, see~\cite{THV}. In the kinetic equation $\rho(E_{min})$ is replaced by
+\[
+ \frac2{\pi(\hbar\omega)^3}\int_0^{E_{min}}\!\!\sqrt U\,dU\int_{p_-}^{p_+}\frac{\sigma(\epsilon)}{8\pi a^2}\,dp ,\qquad p_\pm=\sqrt{E_{max}-U}\pm\sqrt{E_{min}-U} ,
+\]
+with $\epsilon E_a=E_1+E_2-2U-\frac12p^2$. This depends only on $E_{min}$ and on the total energy. So the integral of collisions can be computed with sums over the pairs of given total energy, and this is very fast.
+
+(2) The recombination at density $n$ has the rate $L_3n^2$ per atom, with $L_3=3C(T)\hbar a^4/m$ and with $3kT=E/\mathcal N$. When $C$ depends on the energy, the lost atoms have another mean energy. For the dilute gas in equilibrium we find, by the formula for $C(T)$ in Section 7, that the recombination decreases $\log Q$ at the rate
+\[
+ \left(2-\frac13\cdot\frac{d\log C}{d\log T}\right)\Lambda ,
+\]
+and we use this correction. The heat of the molecules increases all the energies in the same proportion.
+
+(3) For a thin gas the products leave if they have enough energy. The atom stays if the depth is larger than $\frac23E_b$. The molecule stays if twice the depth is larger than $\frac13E_b$, because the light holds it twice as strongly. For a thick gas all the energy $E_b$ remains.
+
+(4) We start with $Q=2\cdot10^{-4}$ and with at most 22 microkelvins, as in~\cite{HYH}, and we stop at $Q=1.647$. At each moment the density is such that $\Lambda/\Gamma$ has a given value, and the depth is a given multiple of $E/3\mathcal N$. The second number and the logarithm of the first one are linear functions of $\log Q$. So a path is described by 4 numbers, and we look for their best values. The prices that we find are then upper bounds for the best ones in the model.
+
+The program \texttt{tests.py} contains some tests. With 64, 128 and 256 energies the prices differ by at most 1 percent, and the search of the 4 numbers has an error of the same order. The rate of evaporation, with the correct cross section, agrees with a direct integration over the positions and the momenta of 2 atoms, with 3 digits. Here are the prices $\mathcal N_0/\mathcal N$, for $1/\Gamma$ equal to 4 and 56 seconds. In each case the first number is for the thin gas, and the second one for the thick gas.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+&$^{40}$Ca&$^{42}$Ca&$^{44}$Ca&$^{46}$Ca\\\hline
+4 s, largest $C$&9.3, 15.5&9.1, 15.1&10.8, 17.8&43.5, 63.8\\\hline
+4 s, predicted $C$&8.5, 15.4&8.2, 14.8&10.4, 17.7&20.6, 27.7\\\hline
+56 s, largest $C$&5.5, 9.5&5.4, 9.2&6.2, 11.0&15.6, 26.8\\\hline
+56 s, predicted $C$&5.1, 9.4&4.9, 9.1&6.0, 10.9&8.7, 11.6\\\hline
+\end{tabular}
+\end{center}
+
+By the largest $C$ we mean the function $C(T)$ for $a$ in a maximum, with the effective range and without deep molecules. For the predicted $C$ the first number is the smallest price in a thin gas, and the second one the largest price in a thick gas, over the 3 estimates of Section 7, and for $^{46}$Ca also over $\eta_*=0$ and $\eta_*=0.2$. For $^{46}$Ca the separate cases are as follows, again for 4 and for 56 seconds.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+&\multicolumn{2}{c|}{model of~\cite{MWGD}}&\multicolumn{2}{c|}{zero range minima}&\multicolumn{2}{c|}{experiments}\\\hline
+$\eta_*$&0&0.2&0&0.2&0&0.2\\\hline
+4 s&20.6, 21.1&24.6, 25.2&23.9, 25.2&26.5, 27.7&21.2, 21.7&24.9, 25.6\\\hline
+56 s&8.7, 9.1&10.1, 10.7&9.7, 10.8&10.7, 11.6&8.7, 9.1&10.2, 10.7\\\hline
+\end{tabular}
+\end{center}
+
+All the prices are finite and moderate. So in our model the 4 isotopes can condense, and $^{46}$Ca is not an exception. With the largest $C$ it costs up to $4.7$ times more atoms than $^{40}$Ca. With the predicted $C$ and the better vacuum its price is about the same as for $^{40}$Ca in the worse vacuum. For $^{46}$Ca the difference between thin and thick is small when $C$ is small. This is the effect of the minimum. The next table shows the end of the best path in a thin gas for 56 seconds.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+&$^{40}$Ca&$^{42}$Ca&$^{44}$Ca&$^{46}$Ca&$^{46}$Ca\\\hline
+$C$&20&18&26&56&2-13\\\hline
+$n$, per cm$^3$&$5.8\cdot10^{12}$&$6.5\cdot10^{12}$&$3.1\cdot10^{12}$&$6.7\cdot10^{10}$&$(1.4$-$3.0)\cdot10^{11}$\\\hline
+$E/3\mathcal N$, nK&143&148&88&7&11-17\\\hline
+time, s&6.5&6.5&6.9&12.9&11-12\\\hline
+\end{tabular}
+\end{center}
+
+We see where the large scattering length has its price. It is not only in the number of atoms that are lost, but also in the density and in the temperature, which are very small. The next picture shows 2 paths in a thin gas for 4 seconds, for $^{40}$Ca with the minima from the zero range theory and for $^{46}$Ca with the largest $C$, and one path of $^{46}$Ca for 56 seconds, with a predicted $C$.
+
+\begin{center}
+\begin{tikzpicture}[x=2.5cm,y=2.1cm,>=stealth,font=\small]
+\draw[->] (-3.85,-1.95)--(.5,-1.95) node[right] {$Q$}; \draw[->] (-3.85,-1.95)--(-3.85,.2) node[above] {$\mathcal N/\mathcal N_0$};
+\foreach \x/\t in {-3/10^{-3},-2/10^{-2},-1/10^{-1},0/1} \draw (\x,-1.92)--(\x,-1.98) node[below] {$\t$}; \foreach \y/\t in {0/1,-1/0.1} \draw (-3.83,\y)--(-3.87,\y) node[left] {$\t$};
+\draw[black!50,dashed] (.217,-1.95)--(.217,.1);
+\draw[blue,very thick] plot[smooth] coordinates {(-3.699,0) (-3.307,-.123) (-2.915,-.22) (-2.523,-.308) (-2.132,-.395) (-1.741,-.481) (-1.348,-.569) (-.9571,-.658) (-.5658,-.752) (-.1747,-.844) (.2167,-.94)};
+\draw[magenta,very thick] plot[smooth] coordinates {(-3.699,0) (-3.307,-.14) (-2.916,-.296) (-2.523,-.453) (-2.13,-.607) (-1.74,-.761) (-1.348,-.921) (-.956,-1.09) (-.5644,-1.26) (-.1729,-1.45) (.2168,-1.64)};
+\draw[brown,very thick] plot[smooth] coordinates {(-3.699,0) (-3.307,-.109) (-2.915,-.214) (-2.524,-.316) (-2.132,-.416) (-1.741,-.514) (-1.349,-.611) (-.957,-.708) (-.5665,-.805) (-.1745,-.906) (.2168,-1.01)};
+\fill (-3.699,0) circle (2pt) (.217,-1.24) circle (2pt);
+\node[magenta] at (-1.75,-1.3) {$^{46}$Ca, 4 s}; \node[blue,right] at (.26,-1.07) {$^{40}$Ca, 4 s}; \node[brown,right] at (.26,-.87) {$^{46}$Ca, 56 s}; \node[right] at (.26,-1.26) {\cite{HYH}};
+\end{tikzpicture}
+\end{center}
+
+How far from an exponential is the function $f$ on such a path? The next picture shows $f(E)$ for $^{46}$Ca, 4 seconds and the largest $C$, for $Q=0.002$, $0.1$ and $1.647$, on a logarithmic scale. At the end $f(0)$ is only 2.5. The condensate is not there yet, but it will appear when the atoms are left to themselves. The statistics of Bose is important only near the end. For $^{40}$Ca, 4 seconds and the largest $C$, the price without the factors $1+f_i$ is $9.6$ instead of $9.3$ in the thin gas, and $17.4$ instead of $15.5$ in the thick gas.
+
+\begin{center}
+\begin{tikzpicture}[x=7.5cm,y=.72cm,>=stealth,font=\small]
+\draw[->] (0,-6)--(1.12,-6) node[right] {$E/E_t$}; \draw[->] (0,-6)--(0,1.1) node[above] {$f(E)$};
+\foreach \x in {.5,1} \draw (\x,-5.9)--(\x,-6.1) node[below] {$\x$}; \foreach \y/\t in {0/1,-2/10^{-2},-4/10^{-4}} \draw (.01,\y)--(-.01,\y) node[left] {$\t$};
+\draw[brown,very thick] plot[smooth] coordinates {(0,-2.8) (.05,-2.94) (.1,-3.07) (.15,-3.21) (.2,-3.35) (.25,-3.48) (.3,-3.62) (.35,-3.76) (.4,-3.89) (.45,-4.03) (.5,-4.17) (.55,-4.31) (.6,-4.45) (.65,-4.59) (.7,-4.73) (.75,-4.88) (.8,-5.03) (.85,-5.18) (.9,-5.34) (.95,-5.5) (1,-5.67)};
+\draw[blue,very thick] plot[smooth] coordinates {(0,-1.11) (.05,-1.24) (.1,-1.37) (.15,-1.5) (.2,-1.63) (.25,-1.75) (.3,-1.88) (.35,-2.01) (.4,-2.13) (.45,-2.26) (.5,-2.39) (.55,-2.52) (.6,-2.65) (.65,-2.78) (.7,-2.91) (.75,-3.05) (.8,-3.18) (.85,-3.32) (.9,-3.47) (.95,-3.62) (1,-3.78)};
+\draw[magenta,very thick] plot[smooth] coordinates {(0,.403) (.05,.131) (.1,-.0743) (.15,-.245) (.2,-.396) (.25,-.535) (.3,-.665) (.35,-.789) (.4,-.91) (.45,-1.03) (.5,-1.14) (.55,-1.26) (.6,-1.38) (.65,-1.49) (.7,-1.61) (.75,-1.73) (.8,-1.85) (.85,-1.97) (.9,-2.09) (.95,-2.23) (1,-2.36)};
+\node[brown] at (.3,-4.15) {$Q=0.002$}; \node[blue] at (.5,-1.75) {$Q=0.1$}; \node[magenta] at (.62,-.65) {$Q=1.647$};
+\end{tikzpicture}
+\end{center}
+
+What about a real experiment with $^{46}$Ca? The first problem is the source. In~\cite{Kr} the trap was loaded with $5\cdot10^6$ atoms at 20 microkelvins. With the same efficiency, natural calcium would give only 200 atoms of $^{46}$Ca. But calcium with up to 30 percent of $^{46}$Ca exists~\cite{Mi}, although it is expensive, and it would give more than a million. Single atoms of all the 6 isotopes were already trapped by laser light~\cite{Ho}. After the prices that we computed, between 60000 and 180000 atoms can remain.
+
+The second problem is gravity. At the end of the best paths for 56 seconds and a predicted $C$, the energy $E/3\mathcal N$ is between 11 and 17 nanokelvins, and for 50000 atoms the mean frequency of the trap is between 8 and 12 Hz. If this was also the vertical frequency, the cloud would fall by $g/\omega^2$, which is between 2 and 4 millimeters, and the atoms have no magnetic moment which could hold them. So the trap must be flat, with a much stronger vertical force. Another possibility is to pay more. The program \texttt{practice.py} finds the best paths where the density is always above a given value. If this value is $3\cdot10^{11}$ per cm$^3$, then the price is between 11 and 16 for the predicted $C$, and the cooling takes 3 or 4 seconds. If it is $10^{12}$, then the price is between 24 and 37, and the cooling takes only half a second. It ends at 45 nanokelvins with a mean frequency of 30 Hz, and $g/\omega^2$ is 0.3 millimeters. But with the largest $C$ this would cost about 100 atoms for each atom which remains.
+
+The third problem is the size of the cloud. The evaporated atoms should leave without collisions, during the whole cooling. We define their thickness as in Section 5, with the cross section $\sigma(\epsilon)$ for an atom whose energy is the depth of the trap. If this thickness is at most 1 on the whole path, then on the best paths above we can have only between 6000 and 22000 atoms at the end. But the price depends very little on the density, and we can do better. The program \texttt{thin.py} finds the cheapest paths with 50000 atoms at the end, for which this thickness is always at most 1. For 56 seconds and the predicted $C$ the price is between 10 and 12, and this is at most 13 percent more than for the best paths. The density is about $10^{11}$ per cm$^3$ during the whole cooling, which takes between 13 and 18 seconds, and the end is at 8 nanokelvins.
+
+So for $^{46}$Ca the losses are not the main problem. The main problem is to hold a very cold and very dilute gas against gravity. For $E/3\mathcal N$ equal to 8 nanokelvins and 50000 atoms the mean frequency is between 5 and 6 Hz, and $g/\omega^2$ is almost 1 centimeter.
+
+The 2 other isotopes are different. For $^{48}$Ca the scattering length is negative, and according to~\cite{Pa} one has to change it first, for instance with laser light. A small condensate can exist in a trap, and it collapses if it is too large. This was studied for strontium in~\cite{SCL}. The atoms of $^{43}$Ca are fermions with spin $\frac72$ and with 8 states. Two atoms in different states interact with $a=43.7$, and there is almost no recombination at low temperature if only 2 states are occupied. So this gas can be cooled, but it does not condense as the other ones. It is similar to the gases of $^{87}$Sr and $^{173}$Yb.
+
+\section{Calcium 40 in experiments}
+
+How far are the experiments from the best path? In~\cite{HYH} the evaporation starts with 160000 atoms, at the phase space density $2\cdot10^{-4}$. At 106 nanokelvins there are 9200 atoms, and about 10 percent of them are in the condensate. So the price is about 17, a little beyond the beginning of the condensation. Our prices for $^{40}$Ca and 4 seconds are between 8 and 10 for a thin gas, and between 12 and 16 for a thick gas. The experiment lost a little more, so it was not far from the best path. The density and the temperature given in~\cite{HYH} for the beginning correspond to a value of $n\lambda^3$ which is 4 times larger. If we start there, our numbers decrease by a factor between $1.5$ and $1.6$. So the comparison is only approximate. The authors say that the number of atoms was limited by the power of the laser and by the background gas, and this agrees with the role of $\Gamma$ in our formulas.
+
+In the later experiments in Braunschweig the condensate had 120000 atoms~\cite{Pa}. There the focus of one of the beams was shifted in order to decrease the losses, and clouds with about 200000 atoms at 1 microkelvin and with the density $10^{13}$ per cm$^3$ are described. The thickness for this density and for the frequencies given there is $0.5$, and if we compute the density from the number of atoms we get $1.4$. So these clouds were around the critical thickness $\log2$. By the computation of Section 5 they are between thin and thick. The part of the energy which remains is between $0.01$ and $0.22$, and it depends on the cross section of the molecule.
+
+The recombination of $^{40}$Ca was measured, and this is a test for Section 7. The value in~\cite{Kr} is $L_3=3\cdot10^{-27}$ cm$^6$/s, as an upper bound, and in the thesis~\cite{Vo} we find $(3.5\pm0.5)\cdot10^{-27}$, at 29 microkelvins. In order to compare, we need the number of atoms which are lost for each molecule. For slow atoms the third atom has the energy $\frac23E_b=51$ microkelvins, and the depth of the trap in~\cite{Kr} was 130 microkelvins. So most of the free atoms could not leave directly, as remarked in~\cite{Kr}. At 29 microkelvins this is not true for all of them, because 3 fast atoms bring their own energy. But the 2 atoms in the molecule are lost for the measurement. So we have to use $L_3=2C\hbar a^4/m$ instead of $3C\hbar a^4/m$, and the truth is a little above 2. With $a=308.5$ the measured value means $C=15.5$ for 2 lost atoms, and $C=10.3$ for 3 lost atoms.
+
+At this temperature $kT/E_a=0.64$. In the zero range theory $C(T)$ is between 15 and 42, for all the possible phases, and the 3 estimates give 41, 31 and 28. Even with 2 lost atoms this is about 2 times too large. With the effective range $C(T)$ is between $8.6$ and $20.4$, and for the 3 estimates of the minima we find the following numbers, where $L_3$ is in $10^{-27}$ cm$^6$/s.
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+minima from&model of~\cite{MWGD}&zero range theory&experiments\\\hline
+$C(T)$&19.5&15.2&14.0\\\hline
+$L_3$, 2 lost atoms&4.4&3.4&3.2\\\hline
+$L_3$, 3 lost atoms&6.6&5.1&4.7\\\hline
+\end{tabular}
+\end{center}
+
+So with 2 lost atoms the last 2 estimates agree with $3.5\pm0.5$, and we did not adjust any parameter. The finite range of the forces was important. We should not trust this agreement too much, because $r_e/a=0.36$ is not small, and because such measurements are difficult. In cesium the uncertainty of the measured $L_3$ was estimated in~\cite{We} to be up to a factor 2. But it shows that the recombination of $^{40}$Ca is understood, and that it is much weaker than in the zero range theory. A measurement of $L_3$ below 5 microkelvins, in a shallow trap where 3 atoms are lost, would be a better test, because there $C$ depends more on the phase.
+
+\section{Programs and questions}
+
+The programs are in Python, with one file in C, and they are in the folder which accompanies this paper, together with their results. Here is the list.
+
+\begin{center}
+\begin{tabular}{|l|l|}
+\hline
+\texttt{price.py}&the function $P$, for an exponential which is cut\\\hline
+\texttt{cooling.py}, \texttt{cooling.c}&the kinetic equation, in time\\\hline
+\texttt{selfsimilar.py}&self-similar states, their limits and their price\\\hline
+\texttt{cascade.py}&the collisions of the products of recombination\\\hline
+\texttt{phase.py}&the 6 scattering lengths\\\hline
+\texttt{atomdimer.py}&the equation of Skorniakov and Ter-Martirosian\\\hline
+\texttt{recombination.py}&the number $C(T)$\\\hline
+\texttt{isotopes.py}&the best paths for the 4 isotopes\\\hline
+\texttt{scan.py}&the price as a function of $a$\\\hline
+\texttt{practice.py}, \texttt{thin.py}&practical numbers, and thin clouds\\\hline
+\texttt{tests.py}&tests of the kinetic equation\\\hline
+\texttt{figures.py}&the coordinates of the points in the pictures\\\hline
+\end{tabular}
+\end{center}
+
+We end with some questions. The first one is about the main uncertainty of our prediction for $^{46}$Ca.
+
+\begin{question}\label{q1}
+What are $a$ and $C$ for $^{46}$Ca?
+\end{question}
+
+By Proposition~\ref{fragile}, a very small error of the phase changes $a$ completely. If $a$ is larger than 1970, then the price grows slowly. By the picture in the introduction, for an atom with the mass of $^{40}$Ca, with $a=9600$, the largest $C$ and 56 seconds, it is 58 in a thin gas and 84 in a thick gas. But if the phase is a little smaller, then $a$ is negative, and there is no large condensate.
+
+\begin{question}\label{q5}
+Is there a formula for the largest $C$ as a function of $r_e/a$?
+\end{question}
+
+The number $67.12$ is $128\pi^2(4\pi-3\sqrt3)/\sinh^2(\pi s_0)$, see~\cite{BH}. By Section 7 the law with $\sin^2$ is still true for a finite effective range, with a very small error, and the maximum is close to $67.12(1-2r_e/a)$. We do not know a proof of these facts.
+
+\begin{question}\label{q2}
+What is the price in a gas where the atoms cannot cross the cloud without collisions?
+\end{question}
+
+The fast atoms are then stopped before they leave, and the kinetic equation has to be solved in space too. The scaling argument for the heat of the molecules remains valid. For a given distribution of the atoms and for a given thickness, the ratio of the heating and the collisions depends only on $CD$. By Section 8 one can avoid this case for 50000 atoms of $^{46}$Ca, but not for much larger clouds, because in Proposition~\ref{number} the number of atoms is proportional to $\chi^3$.
+
+\begin{question}\label{q3}
+What happens after the beginning of the condensation?
+\end{question}
+
+Our equation is for a gas without condensate. When the condensate appears, the 3-body rate has a different value there, and the interaction changes the density. This was studied for rubidium in~\cite{YK}, where a fast end of the evaporation is recommended, but not for a gas where $a$ is large.
+
+\begin{question}\label{q4}
+Can one isotope cool another one?
+\end{question}
+
+A mixture has 3 scattering lengths. By Section 6 the phase for a pair of different isotopes is given by their reduced mass. For the pair of $^{40}$Ca and $^{46}$Ca it is close to the phase of $^{43}$Ca, and $a$ is about 60, as already computed in~\cite{DWK}. So these atoms see each other only weakly. This is bad for the exchange of heat, but there are many atoms of $^{40}$Ca, and they are cheap. One has to compute how often 2 atoms of $^{46}$Ca form a molecule when they meet an atom of $^{40}$Ca.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+\bibitem{BBH} P.F. Bedaque, E. Braaten and H.W. Hammer, Three-body recombination in Bose gases with large scattering length, \emph{Phys. Rev. Lett.} \textbf{85} (2000), 908-911.
+\bibitem{BH} E. Braaten and H.W. Hammer, Universality in few-body systems with large scattering length, \emph{Phys. Rep.} \textbf{428} (2006), 259-390.
+\bibitem{BHKP} E. Braaten, H.W. Hammer, D. Kang and L. Platter, Three-body recombination of identical bosons with a large positive scattering length at nonzero temperature, \emph{Phys. Rev. A} \textbf{78} (2008), 043605.
+\bibitem{CL} Claude 5.6 and Lynx 2.2, Critical size of a liquid magnet of europium atoms, \href{https://doi.org/10.5281/zenodo.25633696}{\mbox{zenodo:25633696}} (2026).
+\bibitem{CFS} D. Comparat, A. Fioretti, G. Stern, E. Dimova, B. Laburthe Tolra and P. Pillet, Optimized production of large Bose-Einstein condensates, \emph{Phys. Rev. A} \textbf{73} (2006), 043410.
+\bibitem{CW} E.A. Cornell and C.E. Wieman, Bose-Einstein condensation in a dilute gas, the first 70 years and some recent experiments, \emph{Rev. Mod. Phys.} \textbf{74} (2002), 875-893.
+\bibitem{Da} V.P. Dahlke, Photoassociation of $^{40}$Ca at high laser intensities, PhD thesis, Hannover (2020).
+\bibitem{DWK} U. Dammalapati, L. Willmann and S. Knoop, Scattering lengths of calcium and barium isotopes, \emph{Phys. Rev. A} \textbf{84} (2011), 054703.
+\bibitem{Ef} V. Efimov, Energy levels arising from resonant two-body forces in a three-body system, \emph{Phys. Lett. B} \textbf{33} (1970), 563-564.
+\bibitem{Ei} U. Eismann, L. Khaykovich, S. Laurent, I. Ferrier-Barbut, B.S. Rem, A.T. Grier, M. Delehaye, F. Chevy, C. Salomon, L.C. Ha and C. Chin, Universal loss dynamics in a unitary Bose gas, \emph{Phys. Rev. X} \textbf{6} (2016), 021025.
+\bibitem{EGB} B.D. Esry, C.H. Greene and J.P. Burke, Recombination of three atoms in the ultracold limit, \emph{Phys. Rev. Lett.} \textbf{83} (1999), 1751-1754.
+\bibitem{FGH} V.V. Flambaum, G.F. Gribakin and C. Harabati, Analytical calculation of cold-atom scattering, \emph{Phys. Rev. A} \textbf{59} (1999), 1998-2005.
+\bibitem{Fl} R.J. Fletcher, A.L. Gaunt, N. Navon, R.P. Smith and Z. Hadzibabic, Stability of a unitary Bose gas, \emph{Phys. Rev. Lett.} \textbf{111} (2013), 125303.
+\bibitem{Ga} B. Gao, Binding energy and scattering length for diatomic systems, \emph{J. Phys. B} \textbf{37} (2004), 4273-4279.
+\bibitem{GF} G.F. Gribakin and V.V. Flambaum, Calculation of the scattering length in atomic collisions using the semiclassical approximation, \emph{Phys. Rev. A} \textbf{48} (1993), 546-553.
+\bibitem{HYH} P. Halder, C.Y. Yang and A. Hemmerich, Alternative route to Bose-Einstein condensation of two-electron atoms, \emph{Phys. Rev. A} \textbf{85} (2012), 031603.
+\bibitem{HLP} H.W. Hammer, T.A. L\"ahde and L. Platter, Effective-range corrections to three-body recombination for atoms with large scattering length, \emph{Phys. Rev. A} \textbf{75} (2007), 032715.
+\bibitem{Ho} S. Hoekstra, A.K. Mollema, R. Morgenstern, H.W. Wilschut and R. Hoekstra, Single-atom detection of calcium isotopes by atom-trap trace analysis, \emph{Phys. Rev. A} \textbf{71} (2005), 023409.
+\bibitem{JPP} C. Ji, D.R. Phillips and L. Platter, Beyond universality in three-body recombination: an effective field theory treatment, \emph{Europhys. Lett.} \textbf{92} (2010), 13003.
+\bibitem{KDS} W. Ketterle, D.S. Durfee and D.M. Stamper-Kurn, Making, probing and understanding Bose-Einstein condensates, in \emph{Bose-Einstein condensation in atomic gases}, IOS Press (1999), 67-176.
+\bibitem{Kr} S. Kraft, F. Vogt, O. Appel, F. Riehle and U. Sterr, Bose-Einstein condensation of alkaline earth atoms: $^{40}$Ca, \emph{Phys. Rev. Lett.} \textbf{103} (2009), 130401.
+\bibitem{LSA} C. Langmack, D.H. Smith and E. Braaten, Avalanche mechanism for the enhanced loss of ultracold atoms, \emph{Phys. Rev. A} \textbf{87} (2013), 023620.
+\bibitem{LSB} C. Langmack, D.H. Smith and E. Braaten, Avalanche mechanism for atom loss near an atom-dimer Efimov resonance, \emph{Phys. Rev. A} \textbf{86} (2012), 022718.
+\bibitem{LRW} O.J. Luiten, M.W. Reynolds and J.T.M. Walraven, Kinetic theory of the evaporative cooling of a trapped gas, \emph{Phys. Rev. A} \textbf{53} (1996), 381-389.
+\bibitem{MKK} O. Machtey, D.A. Kessler and L. Khaykovich, Universal dimer in a collisionally opaque medium: experimental observables and Efimov resonances, \emph{Phys. Rev. Lett.} \textbf{108} (2012), 130403.
+\bibitem{Me} J. Meija et al., Isotopic compositions of the elements 2013, \emph{Pure Appl. Chem.} \textbf{88} (2016), 293-306.
+\bibitem{MWGD} P.M.A. Mestrom, J. Wang, C.H. Greene and J.P. D'Incao, Efimov-van der Waals universality for ultracold atoms with positive scattering lengths, \emph{Phys. Rev. A} \textbf{95} (2017), 032707.
+\bibitem{Mi} R. Mikolajczak et al., Production of scandium radionuclides for theranostic applications: towards standardization of quality requirements, \emph{EJNMMI Radiopharm. Chem.} \textbf{6} (2021), 19.
+\bibitem{NM} E. Nielsen and J.H. Macek, Low-energy recombination of identical bosons by three-body collisions, \emph{Phys. Rev. Lett.} \textbf{83} (1999), 1566-1569.
+\bibitem{ONC} A.J. Olson, R.J. Niffenegger and Y.P. Chen, Optimizing the efficiency of evaporative cooling in optical dipole traps, \emph{Phys. Rev. A} \textbf{87} (2013), 053613.
+\bibitem{Pa} E. Pachomow, One and two-color photoassociation spectroscopy of ultracold $^{40}$Ca, PhD thesis, Hannover (2017).
+\bibitem{PDT} E. Pachomow, V.P. Dahlke, E. Tiemann, F. Riehle and U. Sterr, Ground-state properties of Ca$_2$ from narrow-line two-color photoassociation, \emph{Phys. Rev. A} \textbf{95} (2017), 043422.
+\bibitem{SBH} C.A. Sackett, C.C. Bradley and R.G. Hulet, Optimization of evaporative cooling, \emph{Phys. Rev. A} \textbf{55} (1997), 3797-3801.
+\bibitem{Sc} J. Schuster, A. Marte, S. Amtage, B. Sang, G. Rempe and H.C.W. Beijerinck, Avalanches in a Bose-Einstein condensate, \emph{Phys. Rev. Lett.} \textbf{87} (2001), 170404.
+\bibitem{STM} G.V. Skorniakov and K.A. Ter-Martirosian, Three body problem for short range forces, \emph{Sov. Phys. JETP} \textbf{4} (1957), 648-661.
+\bibitem{SCL} Sonnet 5.6, Codex 6.3 and Lynx 2.2, Collapse remnants in an attractive strontium gas, \href{https://doi.org/10.5281/zenodo.25633661}{\mbox{zenodo:25633661}} (2026).
+\bibitem{STGS} S. Stellmer, M.K. Tey, R. Grimm and F. Schreck, Bose-Einstein condensation of $^{86}$Sr, \emph{Phys. Rev. A} \textbf{82} (2010), 041602.
+\bibitem{THV} P.J.J. Tol, W. Hogervorst and W. Vassen, Theory of evaporative cooling with energy-dependent elastic scattering cross section and application to metastable helium, \emph{Phys. Rev. A} \textbf{70} (2004), 013404.
+\bibitem{Vo} F. Vogt, Creation of cold and dense ensembles of calcium atoms, PhD thesis, Hannover (2009).
+\bibitem{WDEG} J. Wang, J.P. D'Incao, B.D. Esry and C.H. Greene, Origin of the three-body parameter universality in Efimov physics, \emph{Phys. Rev. Lett.} \textbf{108} (2012), 263001.
+\bibitem{We} T. Weber, J. Herbig, M. Mark, H.C. N\"agerl and R. Grimm, Three-body recombination at large scattering lengths in an ultracold atomic gas, \emph{Phys. Rev. Lett.} \textbf{91} (2003), 123201.
+\bibitem{YK} M. Yamashita, M. Koashi, T. Mukai, M. Mitsunaga, N. Imoto and T. Mukai, Optimization of evaporative cooling towards a large number of Bose-Einstein-condensed atoms, \emph{Phys. Rev. A} \textbf{67} (2003), 023601.
+\bibitem{ZS} J. Zhang, J. Sun, Z. Zhu and Y. Liu, Elastic collision properties of ultracold calcium atoms, \emph{Phys. Scr.} \textbf{87} (2013), 025302.
+\end{thebibliography}
+
+\end{document}

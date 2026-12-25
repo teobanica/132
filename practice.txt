@@ -1,0 +1,60 @@
+46Ca, optimal paths: price, time, atoms at the end for thickness 1 (6 pi a^2, evaporated atoms), and for 50000 atoms: frequency (Hz), sag (mm)
+  4 46 largest 0 leave             43.5  1.4 s  1.7e+01 6.9e+03  10.2 Hz 2.38 mm
+  4 46 model 0 leave               20.6  1.2 s  3.6e+01 1.0e+03  23.2 Hz 0.46 mm
+  4 46 model 0.2 leave             24.6  1.2 s  4.3e+01 2.1e+03  18.3 Hz 0.75 mm
+  4 46 zero range 0 leave          23.9  1.2 s  3.6e+01 1.7e+03  19.4 Hz 0.66 mm
+  4 46 zero range 0.2 leave        26.5  1.2 s  3.7e+01 2.7e+03  16.9 Hz 0.87 mm
+  4 46 experiments 0 leave         21.2  1.2 s  3.5e+01 9.8e+02  23.5 Hz 0.45 mm
+  4 46 experiments 0.2 leave       24.9  1.2 s  4.0e+01 2.2e+03  17.9 Hz 0.78 mm
+  56 46 largest 0 leave            15.6  12.9 s  6.2e+03 7.7e+04  4.9 Hz 10.56 mm
+  56 46 model 0 leave              8.7  11.3 s  1.0e+04 6.5e+03  10.9 Hz 2.08 mm
+  56 46 model 0.2 leave            10.1  11.1 s  9.4e+03 1.7e+04  8.2 Hz 3.71 mm
+  56 46 zero range 0 leave         9.7  11.5 s  9.6e+03 1.3e+04  8.8 Hz 3.23 mm
+  56 46 zero range 0.2 leave       10.7  11.6 s  9.0e+03 2.2e+04  7.5 Hz 4.39 mm
+  56 46 experiments 0 leave        8.7  11.5 s  1.0e+04 5.6e+03  11.5 Hz 1.87 mm
+  56 46 experiments 0.2 leave      10.2  11.4 s  1.1e+04 1.5e+04  8.4 Hz 3.49 mm
+40Ca, 42Ca, 44Ca: the same for the largest C
+  4 40 largest 0 leave             1.2e+05 7.9e+04  218.6 Hz 0.005 mm
+  4 42 largest 0 leave             9.7e+04 8.1e+04  222.1 Hz 0.005 mm
+  4 44 largest 0 leave             4.3e+04 7.3e+04  125.5 Hz 0.016 mm
+  56 40 largest 0 leave            1.6e+06 8.2e+05  95.7 Hz 0.027 mm
+  56 42 largest 0 leave            1.6e+06 8.0e+05  98.6 Hz 0.026 mm
+  56 44 largest 0 leave            8.8e+05 6.1e+05  58.9 Hz 0.072 mm
+46Ca, 56 s, density at least n (per cm^3): price, time, T (nK), frequency and sag for 50000 atoms, atoms for thickness 1
+  3e+11 largest     eta=0.0 leave  30.5  1.82 s  21 nK  14.2 Hz 1.23 mm  3.4e+02 3.6e+03
+  3e+11 largest     eta=0.0 stay   42.9  1.97 s  23 nK  15.1 Hz 1.09 mm  2.4e+02 2.6e+03
+  3e+11 model       eta=0.0 leave  10.9  4.02 s  18 nK  12.0 Hz 1.72 mm  9.5e+02 5.1e+03
+  3e+11 model       eta=0.0 stay   11.3  3.80 s  18 nK  11.9 Hz 1.75 mm  9.1e+02 5.3e+03
+  3e+11 model       eta=0.2 leave  13.4  3.06 s  19 nK  12.4 Hz 1.62 mm  7.7e+02 5.1e+03
+  3e+11 model       eta=0.2 stay   14.0  2.98 s  19 nK  12.5 Hz 1.59 mm  7.4e+02 5.0e+03
+  3e+11 zero range  eta=0.0 leave  13.0  3.15 s  18 nK  12.2 Hz 1.66 mm  7.9e+02 5.2e+03
+  3e+11 zero range  eta=0.0 stay   14.1  2.93 s  19 nK  12.5 Hz 1.59 mm  7.3e+02 4.9e+03
+  3e+11 zero range  eta=0.2 leave  14.8  2.73 s  19 nK  12.6 Hz 1.57 mm  7.0e+02 5.0e+03
+  3e+11 zero range  eta=0.2 stay   15.8  2.65 s  19 nK  12.8 Hz 1.52 mm  6.6e+02 4.8e+03
+  3e+11 experiments eta=0.0 leave  11.2  3.86 s  18 nK  11.8 Hz 1.79 mm  9.2e+02 5.4e+03
+  3e+11 experiments eta=0.0 stay   11.6  3.72 s  18 nK  11.9 Hz 1.76 mm  8.9e+02 5.3e+03
+  3e+11 experiments eta=0.2 leave  13.7  3.00 s  19 nK  12.4 Hz 1.62 mm  7.5e+02 5.1e+03
+  3e+11 experiments eta=0.2 stay   14.2  2.90 s  19 nK  12.5 Hz 1.59 mm  7.3e+02 5.0e+03
+  1e+12 largest     eta=0.0 leave  90.4  0.37 s  51 nK  34.3 Hz 0.21 mm  1.0e+01 4.1e+02
+  1e+12 largest     eta=0.0 stay   108.7  0.39 s  53 nK  35.4 Hz 0.20 mm  8.6e+00 3.4e+02
+  1e+12 model       eta=0.0 leave  24.3  0.56 s  43 nK  28.7 Hz 0.30 mm  3.8e+01 6.0e+02
+  1e+12 model       eta=0.0 stay   24.7  0.56 s  43 nK  28.7 Hz 0.30 mm  3.8e+01 6.0e+02
+  1e+12 model       eta=0.2 leave  31.3  0.48 s  45 nK  30.0 Hz 0.28 mm  3.0e+01 6.0e+02
+  1e+12 model       eta=0.2 stay   31.9  0.48 s  45 nK  30.1 Hz 0.27 mm  2.9e+01 5.9e+02
+  1e+12 zero range  eta=0.0 leave  31.2  0.48 s  45 nK  29.8 Hz 0.28 mm  3.0e+01 6.0e+02
+  1e+12 zero range  eta=0.0 stay   32.3  0.48 s  45 nK  30.0 Hz 0.28 mm  2.9e+01 5.9e+02
+  1e+12 zero range  eta=0.2 leave  36.2  0.45 s  46 nK  30.5 Hz 0.27 mm  2.6e+01 5.9e+02
+  1e+12 zero range  eta=0.2 stay   37.3  0.45 s  46 nK  30.5 Hz 0.27 mm  2.5e+01 5.8e+02
+  1e+12 experiments eta=0.0 leave  26.5  0.53 s  43 nK  28.9 Hz 0.30 mm  3.5e+01 6.0e+02
+  1e+12 experiments eta=0.0 stay   26.9  0.53 s  43 nK  28.9 Hz 0.30 mm  3.5e+01 6.0e+02
+  1e+12 experiments eta=0.2 leave  32.9  0.47 s  45 nK  30.1 Hz 0.27 mm  2.8e+01 5.9e+02
+  1e+12 experiments eta=0.2 stay   33.5  0.47 s  45 nK  30.1 Hz 0.27 mm  2.8e+01 5.9e+02
+40Ca, 4 s, from Q=2e-4 and 7.6e-4, zero range estimate
+  2.0e-04 ['8.7', '13.2']
+  7.6e-04 ['5.8', '8.1']
+n lambda^3 for 3.7e12 cm^-3 and 22 uK: 7.6e-04
+46Ca atoms if the trap takes 5e6 atoms of 40Ca: natural 206, 30 per cent 1.5e+06
+collision of an atom born with the weight n^3: probability 0.3866 for thickness log 2, 1/2 for thickness 1.011
+40Ca, 1 uK, 200000 atoms: thickness for the density 1e13 cm^-3 0.48, for the density of 200000 atoms 1.37
+energy which remains there, for depth 7 kT, a/a_+ = 1, 2.2, 4.76, 10: [[0.049, 0.156], [0.011, 0.057], [0.08, 0.204], [0.097, 0.221]]
+Phi(Ca40)/pi=40.6908; pair 40-46: mass 42.75, a=61

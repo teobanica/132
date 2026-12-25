@@ -1,0 +1,44 @@
+test: evaporation of a truncated exponential, kinetic equation over textbook formula, rate and energy
+  48 cells, depth 6: 0.99876 1.00025
+  48 cells, depth 8: 0.99827 1.00031
+  48 cells, depth 10: 0.99759 1.00038
+  96 cells, depth 6: 0.99969 1.00006
+  96 cells, depth 8: 0.99957 1.00008
+  96 cells, depth 10: 0.99940 1.00009
+  192 cells, depth 6: 0.99992 1.00002
+  192 cells, depth 8: 0.99989 1.00002
+  192 cells, depth 10: 0.99985 1.00002
+ramp r: limits of eps D (best density) and of beta C D
+  0.01  188 (95)  276.5
+  0.03  523 (44.2)  320.8
+  0.1  1305 (21.1)  359.7
+  0.3  2487 (11.9)  385.9
+  1  4076 (7.5)  405.4
+  3  5309 (5.68)  416.0
+  10  6077 (4.89)  421.8
+  100  6479 (4.54)  424.7
+limits 6528.4 425.2
+with Bose factors, r=100: eps D/(1+D)^3
+  [(0.1, 6475), (0.5, 6455), (3.0, 6333)]
+eps Q, price: kinetic equation, truncated exponential, 3-body/background
+  1e-06  0.2166  0.2141  1.698
+  1e-05  0.2559  0.2542  1.666
+  1e-04  0.3090  0.3101  1.630
+  1e-03  0.3829  0.3918  1.583
+  1e-02  0.4898  0.5193  1.549
+  1e-01  0.6555  0.7382  1.489
+  1e+00  0.9277  1.1812  1.421
+  1e+01  1.4226  2.4707  1.338
+beta C Q, price for eps Q=1e-9: kinetic equation, truncated exponential
+  1  0.1841  0.1814
+  2  0.2081  0.2052
+  5  0.2566  0.2547
+  10  0.3120  0.3140
+  20  0.3930  0.4073
+  30  0.4598  0.4896
+  40  0.5194  0.5685
+  60  0.6270  0.7279
+  80  0.7264  0.8995
+  110  0.8674  1.2014
+  140  1.0038  1.5922
+  200  1.2723  2.9768
